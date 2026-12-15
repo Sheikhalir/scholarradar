@@ -1,0 +1,2 @@
+import { sqliteTable,text,primaryKey } from "drizzle-orm/sqlite-core";
+export const saved=sqliteTable("saved",{owner:text("owner").notNull(),record:text("record").notNull(),stage:text("stage").notNull(),note:text("note").notNull()},t=>[primaryKey({columns:[t.owner,t.record]})]);

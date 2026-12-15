@@ -1,2 +1,17 @@
-# scholarradar
-Graduate funding and event opportunities with a private application tracker. https://scholarradar.vibrantounce9.chatgpt.site
+# ScholarRadar
+A searchable public directory of US graduate funding, tech events, youth summits and fellowships. Graduate Funding puts master’s and PhD opportunities in a single view with degree and funding filters. Events has separate categories. Each record includes official application guidance, coverage, a deadline or an explicit timing note, and its review date.
+
+## Using the app
+Browse anonymously. Choose Sign in to save an opportunity, then open Saved to update its stage, add up to 2,000 characters of notes or remove the entry. Signing out leaves records stored for the account. The directory never publishes these notes. Account identity comes from the Sites authentication gateway. Dates use UTC for day-level comparisons; consult the organizer for the exact cutoff.
+
+## Funding labels
+A funded PhD opening is a lab’s advertised funded place; check its actual offer for stipend, fees, health insurance and summer. Competitive TA/RA requires selection and a qualifying appointment. Partial tuition leaves tuition and living costs. Registration scholarships address admission, travel grants reimburse eligible travel, and fully sponsored places depend on sponsor-specific terms. Fellowship terms may differ by nominating country.
+
+## Technology and setup
+React, TypeScript and Vinext serve the directory and API on Workers. SQLite-compatible Cloudflare D1 stores personal tracker entries. No paid data API, scraping service or AI key is needed. Use Node 24 and the checked-in lockfile. Install with npm ci using the package registry and locked Vinext source. Run npm run dev for the directory, npm run build for the production bundle, node --test tests/*.test.mjs for the isolation checks, and node scripts/review.mjs for the source review queue. A plain local development server has no authenticated gateway session.
+
+## Data and stewardship
+The public source set is data/directory.json. It links to the universities, labs and organizers. Curators should review live first-party terms, update the evidence date, and stage changes in a branch before merging. The review tool takes an optional candidate JSON file, validates required fields, and lists expired deadlines and records older than 90 days. It does not automatically promote or claim fresh opportunities. See HANDOFF.md for releases and operations.
+
+## Privacy and deployment
+Production requires the trusted Sites ingress and the DB binding. An independent deployment needs a trusted identity provider and a gateway that strips client-supplied identity headers. Never expose this implementation behind an untrusted header-forwarding reverse proxy. For anonymous self-hosting, disable the tracker API until trusted authentication is configured. See HANDOFF.md. Code is MIT licensed. Linked organizations retain their content rights.
