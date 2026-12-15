@@ -1,0 +1,55 @@
+﻿institution_id,name,region,city,campus,type,site
+31FR,NHL Stenden Hogeschool,Friesland,Leeuwarden,Main institution address,University of applied sciences,https://www.nhl.nl
+21QO,Theologische Universiteit Apeldoorn,Gelderland,Apeldoorn,Main institution address,Research university,https://www.tua.nl
+27NF,ArtEZ,Gelderland,Arnhem,Main institution address,University of applied sciences,https://www.artez.nl
+25KB,Hogeschool van Arnhem en Nijmegen,Gelderland,Arnhem,Main institution address,University of applied sciences,https://www.han.nl/
+09OT,Iselinge Hogeschool,Gelderland,Doetinchem,Main institution address,University of applied sciences,https://www.iselingehogeschool.nl
+25BA,Christelijke Hogeschool Ede,Gelderland,Ede,Main institution address,University of applied sciences,https://www.che.nl
+21PM,Radboud Universiteit Nijmegen,Gelderland,Nijmegen,Main institution address,Research university,https://www.ru.nl
+30HD,Hogeschool Van Hall Larenstein,Gelderland,Velp Gld,Main institution address,University of applied sciences,https://www.vanhall-larenstein.nl
+30TX,Aeres Hogeschool,Gelderland,Wageningen,Main institution address,University of applied sciences,https://www.aereshogeschool.nl
+21PI,Wageningen University,Gelderland,Wageningen,Main institution address,Research university,https://www.wur.nl
+25BE,Hanzehogeschool Groningen,Groningen,Groningen,Main institution address,University of applied sciences,https://www.hanze.nl/
+21PC,Rijksuniversiteit Groningen,Groningen,Groningen,Main institution address,Research university,https://www.rug.nl/
+22NC,Open Universiteit,Limburg,Heerlen,Main institution address,Research university,https://www.ou.nl/
+25JX,Zuyd Hogeschool,Limburg,Heerlen,Main institution address,University of applied sciences,https://www.hszuyd.nl/
+21PJ,Universiteit Maastricht,Limburg,Maastricht,Main institution address,Research university,https://www.maastrichtuniversity.nl
+21CW,HAS green academy,Noord-Brabant,'S-Hertogenbosch,Main institution address,University of applied sciences,https://www.has.nl
+21UI,Breda University of Applied Sciences,Noord-Brabant,Breda,Main institution address,University of applied sciences,https://www.buas.nl
+02NT,Design Academy Eindhoven,Noord-Brabant,Eindhoven,Main institution address,University of applied sciences,https://www.designacademy.nl/
+30GB,Fontys Hogeschool,Noord-Brabant,Eindhoven,Main institution address,University of applied sciences,https://www.fontys.nl
+21PG,Technische Universiteit Eindhoven,Noord-Brabant,Eindhoven,Main institution address,Research university,https://www.tue.nl/
+08OK,Pedagogische Hogeschool De Kempel,Noord-Brabant,Helmond,Main institution address,University of applied sciences,https://www.kempel.nl
+07GR,Avans Hogeschool,Noord-Brabant,Tilburg,Main institution address,University of applied sciences,https://www.avans.nl
+21PN,Tilburg University,Noord-Brabant,Tilburg,Main institution address,Research university,https://www.uvt.nl
+21QA,Amsterdamse Hogeschool voor de Kunsten,Noord-Holland,Amsterdam,Main institution address,University of applied sciences,https://www.ahk.nl
+02BY,Gerrit Rietveld Academie,Noord-Holland,Amsterdam,Main institution address,University of applied sciences,https://www.rietveldacademie.nl
+21UG,Hogeschool IPABO Amsterdam Alkmaar,Noord-Holland,Amsterdam,Main institution address,University of applied sciences,https://www.hs-ipabo.edu
+28DN,Hogeschool van Amsterdam,Noord-Holland,Amsterdam,Main institution address,University of applied sciences,https://www.hva.nl
+21PK,Universiteit van Amsterdam,Noord-Holland,Amsterdam,Main institution address,Research university,https://www.uva.nl
+21PL,Vrije Universiteit Amsterdam,Noord-Holland,Amsterdam,Main institution address,Research university,https://www.vu.nl
+23AH,Saxion Hogeschool,Overijssel,Enschede,Main institution address,University of applied sciences,https://www.saxion.nl
+21PH,Universiteit Twente,Overijssel,Enschede,Main institution address,Research university,https://www.utwente.nl
+01VU,Christelijke Hogeschool Windesheim,Overijssel,Zwolle,Main institution address,University of applied sciences,https://www.windesheim.nl/
+00IC,Hogeschool KPZ,Overijssel,Zwolle,Main institution address,University of applied sciences,https://www.kpz.nl/
+22HH,Stichting Hogeschool Viaa,Overijssel,Zwolle,Main institution address,University of applied sciences,https://www.viaa.nl
+25DW,Hogeschool Utrecht,Utrecht,Utrecht,Main institution address,University of applied sciences,https://www.hu.nl
+00MF,Hogeschool voor de Kunsten Utrecht,Utrecht,Utrecht,Main institution address,University of applied sciences,https://www.hku.nl
+10IZ,Marnix Academie,Utrecht,Utrecht,Main institution address,University of applied sciences,https://www.marnixacademie.nl
+00DV,Protestantse Theologische Universiteit,Utrecht,Utrecht,Main institution address,Research university,https://www.pthu.nl
+25AV,Theologische Universiteit van de Nederlandse Gereformeerde Kerken,Utrecht,Utrecht,Main institution address,Research university,https://www.tuu.nl
+21PD,Universiteit Utrecht,Utrecht,Utrecht,Main institution address,Research university,https://www.uu.nl
+23BF,Universiteit voor Humanistiek,Utrecht,Utrecht,Main institution address,Research university,https://www.uvh.nl
+21MI,HZ University of Applied Sciences,Zeeland,Vlissingen,Main institution address,University of applied sciences,https://www.hz.nl
+27UM,De Haagse Hogeschool,Zuid-Holland,'S-Gravenhage,Main institution address,University of applied sciences,https://www.dehaagsehogeschool.nl
+23KJ,Hogeschool der Kunsten Den Haag,Zuid-Holland,'S-Gravenhage,Main institution address,University of applied sciences,https://www.koncon.nl
+02NR,Hotelschool The Hague,Zuid-Holland,'S-Gravenhage,Main institution address,University of applied sciences,https://www.hotelschool.nl
+21PF,Technische Universiteit Delft,Zuid-Holland,Delft,Main institution address,Research university,https://www.tudelft.nl
+15BK,Driestar educatief,Zuid-Holland,Gouda,Main institution address,University of applied sciences,https://www.driestar-educatief.nl
+21RI,Hogeschool Leiden,Zuid-Holland,Leiden,Main institution address,University of applied sciences,https://www.hsleiden.nl/
+21PB,Universiteit Leiden,Zuid-Holland,Leiden,Main institution address,Research university,https://www.leidenuniv.nl
+14NI,"Codarts, Hogeschool voor de Kunsten",Zuid-Holland,Rotterdam,Main institution address,University of applied sciences,https://www.codarts.nl
+21PE,Erasmus Universiteit Rotterdam,Zuid-Holland,Rotterdam,Main institution address,Research university,https://www.eur.nl
+27PZ,Hogeschool Inholland,Zuid-Holland,Rotterdam,Main institution address,University of applied sciences,https://www.inholland.nl
+22OJ,Hogeschool Rotterdam,Zuid-Holland,Rotterdam,Main institution address,University of applied sciences,https://www.hogeschoolrotterdam.nl
+30VP,Hogeschool Thomas More,Zuid-Holland,Rotterdam,Main institution address,University of applied sciences,

@@ -9,7 +9,11 @@
     "closesAt": null,
     "funding": "Admission January 10. Competitive CSC, Beijing and PKU awards; consult the program for award rules.",
     "source": "https://isd.pku.edu.cn/en/detail.php?id=857",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "pku-cs-zh",
@@ -21,7 +25,11 @@
     "closesAt": null,
     "funding": "Admission December 25. Funding is competitive.",
     "source": "https://isd.pku.edu.cn/en/detail.php?id=857",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "sustech-cse-r1",
@@ -33,7 +41,11 @@
     "closesAt": null,
     "funding": "CSC and university scholarships available; award terms differ.",
     "source": "https://cse.sustech.edu.cn/en/notices/3796.html",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "sustech-cse-r2",
@@ -45,7 +57,11 @@
     "closesAt": null,
     "funding": "Check funding availability for this round; the admission window alone does not confirm funding.",
     "source": "https://cse.sustech.edu.cn/en/notices/3796.html",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "sjtu",
@@ -57,7 +73,11 @@
     "closesAt": null,
     "funding": "CSC final February 15; Shanghai/SJTU scholarships March 31; May 31 is the self-funded cutoff.",
     "source": "https://global.sjtu.edu.cn/en/study-sjtu/prospective/degree-programs/270",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "xjtu",
@@ -69,7 +89,11 @@
     "closesAt": "2027-05-15T17:00:00+08:00",
     "funding": "CSC High-Level February 28; general scholarship March 31 at 17:00 Beijing time; self-funded May 15 at 17:00 Beijing time.",
     "source": "https://sie.xjtu.edu.cn/en/info/1224/3281.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "hit",
@@ -81,7 +105,11 @@
     "closesAt": null,
     "funding": "Competitive CSC award can cover tuition, accommodation, insurance and stipend.",
     "source": "https://studyathit.hit.edu.cn/18366/list.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "csu-silk-road",
@@ -93,7 +121,11 @@
     "closesAt": null,
     "funding": "Pakistan is listed. Supervisor acceptance is required. Competitive tuition, housing, insurance and stipend.",
     "source": "https://intl.csu.edu.cn/info/1143/4045.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "tongji-r1",
@@ -105,7 +137,11 @@
     "closesAt": null,
     "funding": "CSC High-Level and self-funded routes in this round.",
     "source": "https://study.tongji.edu.cn/en/info/1010/1224.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "tongji-r2",
@@ -117,7 +153,11 @@
     "closesAt": null,
     "funding": "University and municipal awards or self-funded routes in this round.",
     "source": "https://study.tongji.edu.cn/en/info/1010/1224.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "zju",
@@ -129,7 +169,11 @@
     "closesAt": null,
     "funding": "CSC Type B December 31; standard February 28 admission cutoff; certain programs have a May 31 cutoff listed separately.",
     "source": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "xmu",
@@ -141,7 +185,10 @@
     "closesAt": null,
     "funding": "CSC February 20; Fujian scholarship April 30; May 31 self-funded.",
     "source": "https://admissions.xmu.edu.cn/info/1020/1787.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s"
+    ]
   },
   {
     "id": "nuaa",
@@ -153,7 +200,11 @@
     "closesAt": null,
     "funding": "Eligible countries include Pakistan. See major table for Computer Science and Technology. Selected funding covers tuition, housing, insurance and stipend; travel not covered.",
     "source": "https://cie.nuaa.edu.cn/2026/1130/c16510a419233/page.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   },
   {
     "id": "snnu",
@@ -165,7 +216,10 @@
     "closesAt": null,
     "funding": "Competitive CSC support covers tuition, registration, housing, stipend and insurance; Computer Science is listed at doctoral level.",
     "source": "https://study.snnu.edu.cn/en/info/1090/2026.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "PhD"
+    ]
   },
   {
     "id": "hust",
@@ -177,6 +231,10 @@
     "closesAt": null,
     "funding": "Competitive CSC full award. Admission guide gives minimum grades including 3.0 on a 4.0 scale; check stated alternatives and program rules.",
     "source": "https://iso.hust.edu.cn/info/1194/5146.htm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "degrees": [
+      "Master’s",
+      "PhD"
+    ]
   }
 ]
