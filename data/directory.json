@@ -11,7 +11,23 @@
     "source": "https://www.wiu.edu/graduate_assistantships/",
     "apply": "https://www.wiu.edu/graduate_studies/international/process.php",
     "details": "https://www.wiu.edu/graduate_assistantships/stipend.php",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": null,
+    "academic": "Admission to the graduate degree is required before assistantship selection.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Student fees and insurance. Summer salary and future appointment rates require confirmation.",
+    "window": "Not announced",
+    "evidence": [
+      "https://www.wiu.edu/graduate_studies/international/faqapplyingforga.php"
+    ],
+    "disciplines": [
+      "Computing & Technology"
+    ]
   },
   {
     "id": "umn-data",
@@ -25,7 +41,21 @@
     "source": "https://www-users.cse.umn.edu/~cge/recruiting.html",
     "apply": "https://www-users.cse.umn.edu/~cge/recruiting.html",
     "details": "https://www-users.cse.umn.edu/~cge/recruiting.html",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2026-12-15",
+    "start": "Fall 2027",
+    "academic": "Lab asks for an MS in CS, or a bachelor’s from a QS top-100 university or with a SIGMOD, VLDB or ICDE publication.",
+    "technical": "Strong math and programming. Database or ML knowledge is desirable.",
+    "documents": "Introduction, résumé, transcript, research experience, intended start and post-graduation plans.",
+    "remaining": "Fees, insurance, summer and stipend amount are unspecified.",
+    "window": "Open",
+    "evidence": [],
+    "disciplines": [
+      "Computing & Technology"
+    ]
   },
   {
     "id": "siue-geo",
@@ -39,7 +69,21 @@
     "source": "https://www.siue.edu/financial-aid/scholarships/scholarships-awards-grants/list-feed/geo-award.shtml",
     "apply": "https://www.siue.edu/admissions/international/how-to-apply/graduate.shtml",
     "details": "https://www.siue.edu/paying-for-college/international.shtml",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": null,
+    "academic": "First-time, fully admitted, full-time international students. Transcript review.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Tuition beyond the discount, fees and living expenses.",
+    "window": "Not announced",
+    "evidence": [],
+    "disciplines": [
+      "Other / Interdisciplinary"
+    ]
   },
   {
     "id": "lf-travel",
@@ -53,7 +97,21 @@
     "source": "https://events.linuxfoundation.org/about/travel-fund-request/",
     "apply": "https://events.linuxfoundation.org/about/travel-fund-request/",
     "details": "https://events.linuxfoundation.org/about/travel-fund-request/",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": null,
+    "academic": null,
+    "technical": null,
+    "documents": "Attendance evidence required for reimbursement.",
+    "remaining": "Visa costs, food, registration and miscellaneous travel expenses.",
+    "window": "Not announced",
+    "evidence": [],
+    "disciplines": [
+      "Computing & Technology"
+    ]
   },
   {
     "id": "oyw-summit",
@@ -67,7 +125,21 @@
     "source": "https://apply.oneyoungworld.com/",
     "apply": "https://apply.oneyoungworld.com/",
     "details": "https://apply.oneyoungworld.com/",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": null,
+    "academic": "Each sponsor sets its eligibility criteria.",
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Not announced",
+    "evidence": [],
+    "disciplines": [
+      "Other / Interdisciplinary"
+    ]
   },
   {
     "id": "hpsf-access",
@@ -81,7 +153,23 @@
     "source": "https://events.linuxfoundation.org/hpsf-conference/attend/scholarships-travel-funding/",
     "apply": "https://events.linuxfoundation.org/hpsf-conference/attend/scholarships-travel-funding/",
     "details": "https://events.linuxfoundation.org/about/travel-fund-request/",
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": null,
+    "academic": null,
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Not announced",
+    "evidence": [],
+    "disciplines": [
+      "Science & Math",
+      "Computing & Technology",
+      "Engineering"
+    ]
   },
   {
     "id": "humphrey",
@@ -95,6 +183,351 @@
     "source": "https://www.humphreyfellowship.org/how-to-apply/",
     "apply": "https://www.humphreyfellowship.org/how-to-apply/",
     "details": "https://www.humphreyfellowship.org/how-to-apply/",
+    "verified": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": null,
+    "academic": "Mid-career professionals with a leadership and public service record.",
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Not announced",
+    "evidence": [],
+    "disciplines": [
+      "Social Sciences & Education",
+      "Other / Interdisciplinary"
+    ]
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": "2026-12-01T23:59:00-05:00",
+    "closingDate": "2026-12-01",
+    "start": "Fall 2027",
+    "academic": "General GRE required. Choose at least two research interests.",
+    "technical": "Working knowledge of multivariate calculus and matrix algebra.",
+    "documents": "Academic purpose statement, résumé/CV, transcripts, fall grades where applicable. Consult the application for other required materials.",
+    "remaining": "Application fee $90 before an eligible waiver. Check individual financing plan for other costs.",
+    "window": "Open",
+    "evidence": [
+      "https://gradschool.princeton.edu/admission-onboarding/prepare/application-faqs",
+      "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "princeton-econ",
+    "title": "Economics PhD",
+    "provider": "Princeton University",
+    "disciplines": [
+      "Business & Economics",
+      "Social Sciences & Education"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "Admitted PhD students receive full tuition, student health plan coverage and a base living stipend during regular enrollment.",
+    "deadline": "December 1, 2026 · 11:59 pm Eastern",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/economics",
+    "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
+    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model"
+  },
+  {
+    "opening": "Mid-September, approximately September 15",
+    "opensAt": null,
+    "closesAt": "2026-12-15T23:59:00-05:00",
+    "closingDate": "2026-12-15",
+    "start": "August 2027",
+    "academic": "General GRE optional.",
+    "technical": null,
+    "documents": "Academic purpose statement, résumé/CV, transcripts, fall grades where applicable. Consult the application for other required materials.",
+    "remaining": "Application fee $90 before an eligible waiver. Check individual financing plan for other costs.",
+    "window": "Open",
+    "evidence": [
+      "https://gradschool.princeton.edu/admission-onboarding/prepare/application-faqs",
+      "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "princeton-ece",
+    "title": "Electrical and Computer Engineering PhD",
+    "provider": "Princeton University",
+    "disciplines": [
+      "Engineering",
+      "Computing & Technology"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "Admitted PhD students receive full tuition, student health plan coverage and a base living stipend during regular enrollment.",
+    "deadline": "December 15, 2026 · 11:59 pm Eastern",
+    "source": "https://ece.princeton.edu/academics/graduate/apply",
+    "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
+    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model"
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": "2026-12-15T23:59:00-05:00",
+    "closingDate": "2026-12-15",
+    "start": "Fall 2027",
+    "academic": "General GRE required. Relevant subject tests optional.",
+    "technical": null,
+    "documents": "Academic purpose statement, résumé/CV, transcripts, fall grades where applicable. Consult the application for other required materials.",
+    "remaining": "Application fee $90 before an eligible waiver. Check individual financing plan for other costs.",
+    "window": "Open",
+    "evidence": [
+      "https://gradschool.princeton.edu/admission-onboarding/prepare/application-faqs",
+      "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "princeton-pacm",
+    "title": "Applied and Computational Mathematics PhD",
+    "provider": "Princeton University",
+    "disciplines": [
+      "Science & Math",
+      "Computing & Technology"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "Admitted PhD students receive full tuition, student health plan coverage and a base living stipend during regular enrollment.",
+    "deadline": "December 15, 2026 · 11:59 pm Eastern",
+    "source": "https://www.pacm.princeton.edu/graduate/graduate-training-opportunities",
+    "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
+    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model"
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2026-12-01",
+    "start": null,
+    "academic": null,
+    "technical": null,
+    "documents": null,
+    "remaining": "Unfunded MS applicants must confirm their own budget. Residual fees unspecified.",
+    "window": "Not announced",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "id": "cornell-horticulture",
+    "title": "Horticultural Biology MS",
+    "provider": "Cornell University",
+    "disciplines": [
+      "Agriculture & Environment",
+      "Science & Math"
+    ],
+    "funding": "Competitive graduate support",
+    "coverage": "Competitive support includes tuition, stipend and health insurance. Funded MS students receive a summer stipend if they conduct summer research.",
+    "deadline": "December 1, 2026 · cutoff time unverified",
+    "source": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/",
+    "details": "https://cals.cornell.edu/school-integrative-plant-science/degrees-programs/msphd-graduate-fields/sips-msphd-financial-support",
+    "apply": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/"
+  },
+  {
+    "opening": "March 9, 2026 · 8:00 am ET",
+    "opensAt": "2026-03-09T08:00:00-04:00",
+    "closesAt": "2026-06-19T17:00:00-04:00",
+    "closingDate": "2026-06-19",
+    "start": "Early July 2027",
+    "academic": "Postdoctoral training for health professionals. Review discipline-specific degree and citizenship rules.",
+    "technical": null,
+    "documents": "Unofficial transcripts, personal statement responses and three standardized recommendations.",
+    "remaining": "Salary and benefit terms depend on appointment. Other personal expenses unverified.",
+    "window": "Closed",
+    "evidence": [
+      "https://www.cdc.gov/eis/php/participants/eligibility.html"
+    ],
+    "verified": "2026-12-15",
+    "section": "Events",
+    "category": "Fellowship",
+    "id": "cdc-eis",
+    "title": "Epidemic Intelligence Service",
+    "provider": "Centers for Disease Control and Prevention",
+    "disciplines": [
+      "Health & Medicine",
+      "Science & Math"
+    ],
+    "funding": "Paid fellowship",
+    "coverage": "Full-time, two-year assignment. CDC covers travel to the spring EIS conference for accepted candidates.",
+    "deadline": "June 19, 2026 · 5:00 pm ET",
+    "source": "https://www.cdc.gov/eis/php/participants/",
+    "apply": "https://www.cdc.gov/eis/php/participants/application.html",
+    "details": "https://www.cdc.gov/eis/php/participants/"
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": "2026-10-15T23:59:00-04:00",
+    "closingDate": "2026-10-15",
+    "start": null,
+    "academic": "Tracks for graduate students, predoctoral candidates, postdoctoral and senior researchers.",
+    "technical": "Proposed research must relate to Smithsonian collections, facilities or research interests.",
+    "documents": null,
+    "remaining": "Residual living, travel and insurance costs unverified.",
+    "window": "Closed",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "section": "Events",
+    "category": "Fellowship",
+    "id": "smithsonian-sifp",
+    "title": "Smithsonian Institution Fellowship Program",
+    "provider": "Smithsonian Institution",
+    "disciplines": [
+      "Arts & Humanities",
+      "Science & Math",
+      "Other / Interdisciplinary"
+    ],
+    "funding": "Research stipend",
+    "coverage": "Ten-week graduate award $10,000. Predoctoral award $45,000 annually with up to $5,000 for research.",
+    "deadline": "October 15, 2026 · 11:59 pm ET",
+    "source": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp",
+    "apply": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp",
+    "details": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp"
+  },
+  {
+    "id": "uf-health-services",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Public Health PhD: Health Services Research",
+    "provider": "University of Florida",
+    "source": "https://phhp.ufl.edu/academics/phd-and-professional-programs/public-health-phd/phd-public-health-health-services-research/admissions/",
+    "apply": "https://phhp.ufl.edu/academics/phd-and-professional-programs/public-health-phd/phd-public-health-health-services-research/admissions/",
+    "details": "https://phhp.ufl.edu/academics/phd-and-professional-programs/public-health-phd/phd-public-health-health-services-research/admissions/",
+    "disciplines": [
+      "Health & Medicine"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Competitive assistantships include a biweekly stipend and tuition waivers for 9 credits each fall and spring and 6 in summer.",
+    "opening": "August 30, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-15",
+    "deadline": "January 15, 2027 · assistantship; January 31 · non-assistantship",
+    "start": "Fall 2027",
+    "academic": "Recognized undergraduate degree or equivalent and minimum 3.0 GPA for the final 60 credits. English proficiency requirements apply; GRE optional but recommended.",
+    "technical": null,
+    "documents": "Transcripts or international evaluation, CV, three recommendations and two essays.",
+    "remaining": "Jan. 15 is the assistantship priority deadline; Jan. 31 is the application deadline for non-assistantship or part-time applicants. Confirm fees and any uncovered tuition.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "rochester-political-science",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Political Science PhD",
+    "provider": "University of Rochester",
+    "source": "https://www.sas.rochester.edu/college/psc/graduate/admissions.html",
+    "apply": "https://www.sas.rochester.edu/college/psc/graduate/admissions.html",
+    "details": "https://www.sas.rochester.edu/college/psc/graduate/admissions.html",
+    "disciplines": [
+      "Social Sciences & Education"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "The program reports five years of support with a stipend and health insurance.",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-05",
+    "deadline": "2027-01-05",
+    "start": "Fall 2027",
+    "academic": "GRE required. English proficiency documentation where applicable.",
+    "technical": null,
+    "documents": "Statement of purpose, transcripts, three references and an original English writing sample. CV optional.",
+    "remaining": "Application fee $70. Confirm award details and residual fees.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "utah-economics",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Economics PhD",
+    "provider": "University of Utah",
+    "source": "https://economics.utah.edu/phd-program/phd-admissions.php",
+    "apply": "https://economics.utah.edu/phd-program/phd-admissions.php",
+    "details": "https://economics.utah.edu/phd-program/phd-admissions.php",
+    "disciplines": [
+      "Business & Economics",
+      "Social Sciences & Education"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Qualifying assistantships include stipend, tuition support and health insurance. Funding is not guaranteed with admission.",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-15",
+    "deadline": "2027-01-15",
+    "start": "Fall 2027",
+    "academic": "Bachelor’s degree and 3.0 GPA. GRE not required. English proficiency where applicable.",
+    "technical": "Intermediate microeconomics and macroeconomics, with preparation in calculus, statistics and linear algebra.",
+    "documents": "Three academic references and academic-goals statement.",
+    "remaining": "Confirm current stipend and any student fees. The department recommends submitting by December 31.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "stony-brook-english",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "English PhD",
+    "provider": "Stony Brook University",
+    "source": "https://www.stonybrook.edu/english/graduate/phd-program.html",
+    "apply": "https://www.stonybrook.edu/english/graduate/phd-program.html",
+    "details": "https://www.stonybrook.edu/english/graduate/phd-program.html",
+    "disciplines": [
+      "Arts & Humanities"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Teaching assistantships can provide up to five years of annual stipends and full tuition scholarships, including fees.",
+    "opening": "August 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-01",
+    "deadline": "2027-01-01",
+    "start": "Fall 2027",
+    "academic": "General graduate minimum cumulative GPA is 3.0; English proficiency documentation where applicable. Confirm departmental requirements.",
+    "technical": null,
+    "documents": "Personal statement, recommendation forms and transcripts; see department guidance.",
+    "remaining": "General graduate application fee $100. Confirm funding in the formal offer, including summer, insurance and personal costs.",
+    "window": "Open",
+    "evidence": [
+      "https://www.stonybrook.edu/grad/admissions/apply-graduate-programs.html"
+    ],
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "auburn-geosciences",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Geology or Geography & Environmental Studies MS",
+    "provider": "Auburn University",
+    "source": "https://cosam.auburn.edu/geosciences/students/graduate/index.php",
+    "apply": "https://applygrad.auburn.edu/",
+    "details": "https://cosam.auburn.edu/geosciences/students/graduate/index.php",
+    "disciplines": [
+      "Agriculture & Environment",
+      "Science & Math"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "The department expects a funded teaching-assistant cohort across the two MS programs and the Earth System Science PhD, with $26,500 over 12 months plus a tuition waiver. An appointment is competitive.",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-15",
+    "deadline": "January 15, 2027 · GTA consideration",
+    "start": "Fall 2027",
+    "academic": null,
+    "technical": null,
+    "documents": "Transcripts, references, statement of purpose and CV; follow the department’s instructions for sending materials.",
+    "remaining": "January 15 is for teaching assistantship consideration; check the official program for remaining costs and other application dates.",
+    "window": "Open",
+    "evidence": [],
     "verified": "2026-12-15"
   }
 ]

@@ -15,3 +15,5 @@ The public source set is data/directory.json. It links to the universities, labs
 
 ## Privacy and deployment
 Production requires the trusted Sites ingress and the DB binding. An independent deployment needs a trusted identity provider and a gateway that strips client-supplied identity headers. Never expose this implementation behind an untrusted header-forwarding reverse proxy. For anonymous self-hosting, disable the tracker API until trusted authentication is configured. See HANDOFF.md. Code is MIT licensed. Linked organizations retain their content rights.
+## Browse by discipline
+Select one of nine subjects with the keyword box empty. Counts show catalog coverage within the current section, including closed cycles. Degree, funding, status and optional keyword narrow the selection. Expand a record to compare application opening, cutoff and start, academic eligibility, technical requirements, documents and remaining costs. Some categories have no reviewed listings in a section. Earliest-deadline sorting puts undated entries last.

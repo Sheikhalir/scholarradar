@@ -1,0 +1,5 @@
+import assert from "node:assert/strict";import test from "node:test";import fs from "node:fs";
+import {matches,applicationStatus,disciplines} from "../lib/browse.mjs";
+const rows=JSON.parse(fs.readFileSync(new URL("../data/directory.json",import.meta.url)));
+test("discipline alone browses published records",()=>{const f={discipline:"Business & Economics",category:"All",fund:"All",status:"All",search:"  "};assert.ok(rows.filter(r=>matches(r,f)).some(r=>r.id==="princeton-econ"));assert.ok(!matches(rows[0],f));for(const r of rows)assert.ok(r.disciplines.length&&r.disciplines.every(d=>disciplines.includes(d)))});
+test("status uses stated offsets and preserves unknown windows",()=>{const r=rows.find(x=>x.id==="cdc-eis");assert.equal(applicationStatus({...r,window:"Not announced"},Date.parse(r.opensAt)-1),"Upcoming");assert.equal(applicationStatus({...r,window:"Open"},Date.parse(r.closesAt)),"Open");assert.equal(applicationStatus(r,Date.parse(r.closesAt)+1),"Closed");assert.equal(applicationStatus(rows[0]),"Not announced")});
