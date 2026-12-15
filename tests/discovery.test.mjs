@@ -22,3 +22,8 @@ test("a country filter works without typing keywords",()=>{
  const row={title:"Opportunity",country:"Canada",disciplines:["Engineering"]};
  assert.equal(matches(row,filter),true);assert.equal(matches({...row,country:"China"},filter),false);
 });
+test("timeline dates are review hints, not verified openings",async()=>{
+ const {timelineSignals}=await import("../lib/discovery.mjs");const r=timelineSignals('<script>May 3</script>Applications close February 27, 2027.',sources[3])[0];
+ assert.deepEqual(r.dateSignals,["February 27, 2027"]);
+ assert.equal(r.verifiedOpening,false);
+});

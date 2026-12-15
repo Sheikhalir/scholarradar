@@ -29,7 +29,8 @@
       "Computing & Technology"
     ],
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Western Illinois University"
   },
   {
     "id": "umn-data",
@@ -59,7 +60,8 @@
       "Computing & Technology"
     ],
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "University of Minnesota"
   },
   {
     "id": "siue-geo",
@@ -246,7 +248,8 @@
     "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
     "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Princeton University"
   },
   {
     "opening": "Mid-September, approximately September 15",
@@ -280,7 +283,8 @@
     "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
     "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Princeton University"
   },
   {
     "opening": null,
@@ -314,7 +318,8 @@
     "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
     "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Princeton University"
   },
   {
     "opening": null,
@@ -345,7 +350,8 @@
     "details": "https://cals.cornell.edu/school-integrative-plant-science/degrees-programs/msphd-graduate-fields/sips-msphd-financial-support",
     "apply": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Cornell University"
   },
   {
     "opening": "March 9, 2026 · 8:00 am ET",
@@ -440,7 +446,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "University of Florida"
   },
   {
     "id": "rochester-political-science",
@@ -470,7 +477,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "University of Rochester"
   },
   {
     "id": "utah-economics",
@@ -501,7 +509,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "University of Utah"
   },
   {
     "id": "stony-brook-english",
@@ -533,7 +542,8 @@
     ],
     "verified": "2026-12-15",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Stony Brook University"
   },
   {
     "id": "auburn-geosciences",
@@ -564,7 +574,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "United States",
-    "social": []
+    "social": [],
+    "university": "Auburn University"
   },
   {
     "id": "ubc-civil",
@@ -594,7 +605,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "Canada",
-    "social": []
+    "social": [],
+    "university": "University of British Columbia"
   },
   {
     "id": "mcgill-civil",
@@ -624,7 +636,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "Canada",
-    "social": []
+    "social": [],
+    "university": "McGill University"
   },
   {
     "id": "waterloo-mechatronics",
@@ -654,7 +667,8 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "Canada",
-    "social": []
+    "social": [],
+    "university": "University of Waterloo"
   },
   {
     "id": "hust-cup-ms",
@@ -868,7 +882,8 @@
     "country": "China",
     "social": [
       "https://www.linkedin.com/posts/xiaoxue-gao-ab2095170_phd-phdposition-fullyfundedphd-activity-7501155240243585024-bu3m"
-    ]
+    ],
+    "university": "CUHK-Shenzhen"
   },
   {
     "id": "umanitoba-hydro-phd",
@@ -901,7 +916,8 @@
     "country": "Canada",
     "social": [
       "https://www.linkedin.com/posts/donghoon-lee-dr_two-funded-phd-positions-fall-2027-activity-7498590323812487169-4liH"
-    ]
+    ],
+    "university": "University of Manitoba"
   },
   {
     "id": "umd-coastal-phd",
@@ -934,6 +950,106 @@
     "country": "United States",
     "social": [
       "https://www.linkedin.com/posts/danghan-xie-138b69125_umdcoastalphdfall2027-activity-7494018767136649216-ZFnt"
-    ]
+    ],
+    "university": "University of Maryland"
+  },
+  {
+    "id": "csu-cs-silk-road",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Computer Science and Technology MS",
+    "provider": "Central South University",
+    "university": "Central South University",
+    "country": "China",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "The Silk Road award covers tuition, campus accommodation, medical insurance and a monthly stipend if awarded.",
+    "opening": "Already accepting in the published 2027 call",
+    "deadline": "May 20, 2027 · Silk Road route",
+    "closingDate": "2027-05-20",
+    "opensAt": null,
+    "closesAt": null,
+    "start": "2027 intake",
+    "academic": "Bachelor’s degree and eligibility under the country and program list. Pakistan is listed.",
+    "technical": "English-taught or Chinese-taught track; meet the corresponding language requirement.",
+    "documents": "Supervisor acceptance, transcript, degree, study plan and recommendations; follow the official two-portal instructions.",
+    "remaining": "CNY 500 after initial review if instructed. Travel not listed as covered.",
+    "window": "Open",
+    "source": "https://intl.csu.edu.cn/info/1143/4045.htm",
+    "apply": "https://intl.csu.edu.cn/info/1143/4045.htm",
+    "details": "https://intl.csu.edu.cn/info/1143/4045.htm",
+    "evidence": [
+      "https://intl.csu.edu.cn/info/1140/4042.htm"
+    ],
+    "social": [],
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "tsinghua-advanced-ms",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Advanced Computing Master’s",
+    "provider": "Tsinghua University",
+    "university": "Tsinghua University",
+    "country": "China",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Chinese Government Scholarship consideration is competitive and requires pre-admission. The department recommends round one for scholarship applicants; confirm funding availability before relying on round two.",
+    "opening": "January 1, 2027 · 8:00 am Beijing (round two)",
+    "deadline": "February 27, 2027 · 5:00 pm Beijing (round two admission; not a scholarship deadline)",
+    "closingDate": "2027-02-27",
+    "opensAt": "2027-01-01T08:00:00+08:00",
+    "closesAt": "2027-02-27T17:00:00+08:00",
+    "start": "2027 intake",
+    "academic": "Relevant prior degree and international applicant criteria; see published qualifications and direct-PhD exceptions.",
+    "technical": "English proficiency for non-native speakers: IELTS 6.5 or accepted TOEFL equivalent.",
+    "documents": "Statement, degree and authentication, transcripts, two recommendations, passport; PhD research plan as applicable.",
+    "remaining": "Confirm application fee and coverage under the specific award.",
+    "window": "Open",
+    "source": "https://ac.cs.tsinghua.edu.cn/application.html",
+    "apply": "https://ac.cs.tsinghua.edu.cn/application.html",
+    "details": "https://ac.cs.tsinghua.edu.cn/application.html",
+    "evidence": [
+      "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm"
+    ],
+    "social": [],
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "tsinghua-advanced-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Advanced Computing PhD",
+    "provider": "Tsinghua University",
+    "university": "Tsinghua University",
+    "country": "China",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Chinese Government Scholarship consideration is competitive and requires pre-admission. The department recommends round one for scholarship applicants; confirm funding availability before relying on round two.",
+    "opening": "January 1, 2027 · 8:00 am Beijing (round two)",
+    "deadline": "February 27, 2027 · 5:00 pm Beijing (round two admission; not a scholarship deadline)",
+    "closingDate": "2027-02-27",
+    "opensAt": "2027-01-01T08:00:00+08:00",
+    "closesAt": "2027-02-27T17:00:00+08:00",
+    "start": "2027 intake",
+    "academic": "Relevant prior degree and international applicant criteria; see published qualifications and direct-PhD exceptions.",
+    "technical": "English proficiency for non-native speakers: IELTS 6.5 or accepted TOEFL equivalent.",
+    "documents": "Statement, degree and authentication, transcripts, two recommendations, passport; PhD research plan as applicable.",
+    "remaining": "Confirm application fee and coverage under the specific award.",
+    "window": "Open",
+    "source": "https://ac.cs.tsinghua.edu.cn/application.html",
+    "apply": "https://ac.cs.tsinghua.edu.cn/application.html",
+    "details": "https://ac.cs.tsinghua.edu.cn/application.html",
+    "evidence": [
+      "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm"
+    ],
+    "social": [],
+    "verified": "2026-12-15"
   }
 ]

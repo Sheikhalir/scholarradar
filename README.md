@@ -25,3 +25,7 @@ The collapsible How to use ScholarRadar guide above the section tabs covers brow
 ## Funding discovery and source review
 
 Run `node scripts/discover.mjs --out discovery-review.json` to collect leads from the public NSF Awards API, the Canadian government’s EduCanada directory and UCAS financial aid pages. A read-only GitHub workflow runs weekly and offers a downloadable review artifact when enabled. API grants, general directory entries and social announcements are not automatically added as funded positions. Counts in the app describe the reviewed catalog, not total national availability. See HANDOFF for how to review and publish.
+
+## University directory and timelines
+
+The Universities tab groups named programs and lab openings by institution; country and discipline can be selected without a keyword. General scholarship routes remain in Graduate Funding. Mark a record with the canonical university name using the optional `university` field only when a specific degree or lab opening is supported by sources. Discovery also checks four approved university admissions pages in the three countries and records raw date signals and source hashes. Review these for the correct intake and time zone; results never overwrite catalog deadlines automatically.

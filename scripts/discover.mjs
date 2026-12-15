@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import {createHash} from "node:crypto";
-import {sources,socialURL,awards,links,dedupe} from "../lib/discovery.mjs";
+import {sources,socialURL,awards,links,dedupe,timelineSignals} from "../lib/discovery.mjs";
 const args=process.argv.slice(2);
 function option(flag){const ix=args.indexOf(flag);return ix===-1?null:args[ix+1]}
 async function readBounded(url){
@@ -23,7 +23,7 @@ const rows=[], checks=[];
 for (const source of sources.filter(s=>!only||only===s.id)){
   try{
     const raw=await readBounded(source.url);
-    const found=source.type==="awards"?awards(JSON.parse(raw)):links(raw,source);
+    const found=source.type==="awards"?awards(JSON.parse(raw)):source.type==="timeline"?timelineSignals(raw,source):links(raw,source);
     rows.push(...found);
     checks.push({source:source.id,url:source.url,status:"ok",count:found.length,contentSHA256:createHash("sha256").update(raw).digest("hex")});
   } catch(error){checks.push({source:source.id,url:source.url,status:"unavailable",message:error.message})}
