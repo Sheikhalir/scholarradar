@@ -18,3 +18,16 @@ test('Every official China institution has English-display fields and a searchab
  const a=JSON.parse(readFileSync('data/china-admissions.json','utf8'));
  assert.ok(a.every(r=>r.degrees.length&&r.degrees.every(k=>['Master’s','PhD'].includes(k))));
 });
+test('International admission links match live directory IDs and honor window boundaries',async()=>{
+ const {internationalAdmissionState:state}=await import('../lib/international-admissions.mjs');
+ const records=JSON.parse(readFileSync('data/international-admissions.json','utf8'));
+ assert.equal(records.length,11);
+ assert.equal(new Set(records.map(r=>r.source)).size,records.length);
+ for(const r of records){
+  assert.ok(csvRows(readFileSync(`public/${r.key}-universities.csv`,'utf8')).some(x=>x[0]===r.id));
+  assert.ok(r.source.startsWith('https://') && r.funding && r.verifiedOn);
+  assert.equal(state(r,Date.parse('2026-12-15T19:10:00Z')),r.end?'Open':'Rolling');
+  if(r.end) assert.equal(state(r,Date.parse(r.end)),'Closed');
+ }
+ assert.equal(state({opens:'2027-01-01T00:00:00Z',end:null},Date.parse('2026-12-15')),'Upcoming');
+});

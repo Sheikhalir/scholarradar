@@ -35,3 +35,5 @@ University program records carry reviewed subject tags and a state/province. Fil
 ## U.S. institution index
 
 The U.S. Index provides a searchable CSV and state filters for operating bachelor’s- and graduate-degree institutions in the exact 50 states. It is based on the U.S. Department of Education College Scorecard institution snapshot dated November 2, 2026. A separate filter shows institutions where at least one specific graduate admission window was verified. A federal directory row does not imply open admissions, a particular program, a matching admission profile, active funding, or accreditation.
+
+International admission windows for Canada, the Netherlands, Australia and New Zealand are maintained in `data/international-admissions.json`. Entries use IDs from the respective institution CSV rather than name matching. Set `opens` and `end` to verified timestamps with offsets; if a source publishes only a day, label the cutoff as date-only and link the official guidance. Open admissions and competitive scholarship rounds are labeled separately. A school with no reviewed record is not presumed closed.
