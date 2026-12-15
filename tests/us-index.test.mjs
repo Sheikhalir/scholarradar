@@ -18,7 +18,8 @@ test("open status requires program evidence and excludes expired deadlines",()=>
  const now=Date.parse("2026-12-15T15:55:00Z");
  const open=openPrograms(records,now);
  assert.ok(open.has("228769"));
- assert.equal(open.has("174066"),false,"a lab opening is not a degree admission status");
+ assert.ok((open.get("174066") || []).every(r=>r.admissionVerified),"a lab opening is not a degree admission status");
+ assert.equal(openPrograms(records.filter(r=>!r.admissionVerified),now).size,0);
  assert.equal(open.get("186131").some(x=>x.id==="princeton-econ"),false);
  console.log("Verified-open institutions at validation snapshot:",open.size,"programs:",[...open.values()].flat().length);
 });

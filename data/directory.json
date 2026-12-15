@@ -1542,5 +1542,334 @@
     "social": [],
     "verified": "2026-12-15",
     "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-01",
+    "start": "Fall 2027",
+    "academic": null,
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://csweb.rice.edu/academics/graduate-programs/admission/graduate-program-application",
+      "https://compsci.rice.edu/academics/graduate-programs/graduate-admission"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "rice-cs-phd",
+    "title": "Computer Science PhD",
+    "provider": "Rice University",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "The department describes support through fellowships or research assistantships, typically including tuition and a stipend.",
+    "deadline": "January 1, 2027",
+    "source": "https://csweb.rice.edu/academics/graduate-programs/admission/graduate-program-application",
+    "apply": "https://gradapply.rice.edu/",
+    "details": "https://compsci.rice.edu/academics/graduate-programs/graduate-admission",
+    "country": "United States",
+    "social": [],
+    "university": "Rice University",
+    "region": "Texas",
+    "programs": [
+      "Computer Science",
+      "Machine Learning",
+      "Artificial Intelligence"
+    ],
+    "decisionTimeline": null,
+    "unitid": "227757",
+    "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-01",
+    "start": "Fall 2027",
+    "academic": "Four-year degree or equivalent; minimum undergraduate GPA 3.00/4.00. GRE optional.",
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://cs.uiowa.edu/graduate/admissions",
+      "https://cs.uiowa.edu/graduate/funding"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "iowa-cs-phd",
+    "title": "Computer Science PhD",
+    "provider": "University of Iowa",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "Departmental support is primarily teaching and research assistantships; do not assume an award.",
+    "deadline": "January 1, 2027",
+    "source": "https://cs.uiowa.edu/graduate/admissions",
+    "apply": "https://grad.admissions.uiowa.edu/",
+    "details": "https://cs.uiowa.edu/graduate/funding",
+    "country": "United States",
+    "social": [],
+    "university": "University of Iowa",
+    "region": "Iowa",
+    "programs": [
+      "Computer Science",
+      "Machine Learning",
+      "Artificial Intelligence"
+    ],
+    "decisionTimeline": null,
+    "unitid": "153658",
+    "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-05",
+    "start": "Fall 2027",
+    "academic": "No minimum GPA to apply; the department looks for evidence of ability to maintain 3.45. A master’s degree is not required.",
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://cse.umn.edu/cs/phd-admissions"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "minnesota-tc-cs-phd",
+    "title": "Computer Science PhD",
+    "provider": "University of Minnesota-Twin Cities",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "The January round considers teaching and research assistantships, not fellowship funding.",
+    "deadline": "January 5, 2027 · non-fellowship funding consideration",
+    "source": "https://cse.umn.edu/cs/phd-admissions",
+    "apply": "https://choose.umn.edu/",
+    "details": "https://cse.umn.edu/cs/phd-admissions",
+    "country": "United States",
+    "social": [],
+    "university": "University of Minnesota-Twin Cities",
+    "region": "Minnesota",
+    "programs": [
+      "Computer Science"
+    ],
+    "decisionTimeline": null,
+    "unitid": "174066",
+    "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-03-15",
+    "start": "Fall 2027",
+    "academic": null,
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://cse.tcu.edu/computer-science/graduate/"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "tcu-cs-phd",
+    "title": "Computer Science PhD",
+    "provider": "Texas Christian University",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "Qualified PhD applicants may be considered for teaching or research assistantships with stipend and tuition waiver. The offer specifies actual terms.",
+    "deadline": "March 15, 2027 final · January 15 funding priority",
+    "source": "https://cse.tcu.edu/computer-science/graduate/",
+    "apply": "https://apply.graduate.tcu.edu/",
+    "details": "https://cse.tcu.edu/computer-science/graduate/",
+    "country": "United States",
+    "social": [],
+    "university": "Texas Christian University",
+    "region": "Texas",
+    "programs": [
+      "Computer Science"
+    ],
+    "decisionTimeline": null,
+    "unitid": "228875",
+    "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-15",
+    "start": "Fall 2027",
+    "academic": "Normally 3.0 GPA; the department describes possible exceptions for older degrees with substantial relevant work experience. GRE required.",
+    "technical": "Demonstrate research ability in a relevant faculty research area.",
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://compsci.colostate.edu/graduate-application/"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "csu-fort-collins-cs-phd",
+    "title": "Computer Science PhD",
+    "provider": "Colorado State University-Fort Collins",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "Many PhD students receive support. Awards are competitive and depend on academic merit and fit with faculty research.",
+    "deadline": "January 15, 2027",
+    "source": "https://compsci.colostate.edu/graduate-application/",
+    "apply": "https://gradadmissions.colostate.edu/",
+    "details": "https://compsci.colostate.edu/graduate-application/",
+    "country": "United States",
+    "social": [],
+    "university": "Colorado State University-Fort Collins",
+    "region": "Colorado",
+    "programs": [
+      "Computer Science"
+    ],
+    "decisionTimeline": null,
+    "unitid": "126818",
+    "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-15",
+    "start": "Fall 2027",
+    "academic": "Four-year CS or closely related degree; normally 3.0 GPA. The department lists a possible exception based on substantial relevant work for older degrees; verify eligibility before applying. GRE required.",
+    "technical": "Demonstrate potential for research.",
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://compsci.colostate.edu/graduate-application/"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "id": "csu-fort-collins-cs-ms",
+    "title": "Computer Science MS",
+    "provider": "Colorado State University-Fort Collins",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "A small number of research-active MS applicants receive support. Do not assume funding.",
+    "deadline": "January 15, 2027",
+    "source": "https://compsci.colostate.edu/graduate-application/",
+    "apply": "https://gradadmissions.colostate.edu/",
+    "details": "https://compsci.colostate.edu/graduate-application/",
+    "country": "United States",
+    "social": [],
+    "university": "Colorado State University-Fort Collins",
+    "region": "Colorado",
+    "programs": [
+      "Computer Science"
+    ],
+    "decisionTimeline": null,
+    "unitid": "126818",
+    "admissionVerified": true
+  },
+  {
+    "opening": "November 15, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-05-15",
+    "start": "Fall 2027",
+    "academic": "STEM bachelor’s preferred, not required. GRE optional.",
+    "technical": "Basic calculus and prior programming expected; students lacking data structures need a summer bridge course.",
+    "documents": null,
+    "remaining": "Substantial tuition and living costs remain. The genomics fellowship for U.S. citizens and permanent residents is not included here.",
+    "window": "Rolling",
+    "evidence": [
+      "https://www.hajim.rochester.edu/dsc/graduate/apply.html",
+      "https://www.hajim.rochester.edu/dsc/graduate/tuition-fees.html"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "id": "rochester-ds-ms",
+    "title": "Data Science MS",
+    "provider": "University of Rochester",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Partial merit scholarship",
+    "coverage": "Full-time admits typically receive a partial merit tuition award; the university reports an average award of 33%. No guaranteed assistantship.",
+    "deadline": "Rolling through May 15, 2027 · January 5 priority; February 15 standard",
+    "source": "https://www.hajim.rochester.edu/dsc/graduate/apply.html",
+    "apply": "https://apply.grad.rochester.edu/",
+    "details": "https://www.hajim.rochester.edu/dsc/graduate/tuition-fees.html",
+    "country": "United States",
+    "social": [],
+    "university": "University of Rochester",
+    "region": "New York",
+    "programs": [
+      "Data Science"
+    ],
+    "decisionTimeline": "Usually 4–5 weeks after submission",
+    "unitid": "195030",
+    "admissionVerified": true
+  },
+  {
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": "Fall 2027",
+    "academic": null,
+    "technical": null,
+    "documents": null,
+    "remaining": null,
+    "window": "Open",
+    "evidence": [
+      "https://www.econ.iastate.edu/how-apply-graduate-program",
+      "https://www.econ.iastate.edu/funding-and-costs-grad-students"
+    ],
+    "verified": "2026-12-15",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "id": "iowa-state-econ-phd",
+    "title": "Economics PhD",
+    "provider": "Iowa State University",
+    "disciplines": [
+      "Business & Economics"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "PhD applicants are automatically considered for assistantships. Qualifying appointments offer a stipend and may offset resident-rate tuition in full or part.",
+    "deadline": "January 15, 2027 · admission and funding consideration priority; no separate final date verified",
+    "source": "https://www.econ.iastate.edu/how-apply-graduate-program",
+    "apply": "https://www.econ.iastate.edu/how-apply-graduate-program",
+    "details": "https://www.econ.iastate.edu/funding-and-costs-grad-students",
+    "country": "United States",
+    "social": [],
+    "university": "Iowa State University",
+    "region": "Iowa",
+    "programs": [
+      "Economics",
+      "Agricultural Economics"
+    ],
+    "decisionTimeline": null,
+    "unitid": "153603",
+    "admissionVerified": true
   }
 ]
