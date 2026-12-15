@@ -1,5 +1,5 @@
 # ScholarRadar
-A searchable public directory of US graduate funding, tech events, youth summits and fellowships. Graduate Funding puts master’s and PhD opportunities in a single view with degree and funding filters. Events has separate categories. Each record includes official application guidance, coverage, a deadline or an explicit timing note, and its review date.
+A searchable public directory of graduate funding in the United States, Canada and China, tech events, youth summits and fellowships. Graduate Funding puts master’s and PhD opportunities in a single view with degree and funding filters. Events has separate categories. Each record includes official application guidance, coverage, a deadline or an explicit timing note, and its review date.
 
 ## Using the app
 Browse anonymously. Choose Sign in to save an opportunity, then open Saved to update its stage, add up to 2,000 characters of notes or remove the entry. Signing out leaves records stored for the account. The directory never publishes these notes. Account identity comes from the Sites authentication gateway. Dates use UTC for day-level comparisons; consult the organizer for the exact cutoff.
@@ -21,3 +21,7 @@ Select one of nine subjects with the keyword box empty. Counts show catalog cove
 ## In-app user guide
 
 The collapsible How to use ScholarRadar guide above the section tabs covers browsing, funding labels, dates, the private tracker, and where to apply. It is available signed out, with native keyboard-accessible disclosure. Keep its labels in sync with the controls in `app/directory.tsx`.
+
+## Funding discovery and source review
+
+Run `node scripts/discover.mjs --out discovery-review.json` to collect leads from the public NSF Awards API, the Canadian government’s EduCanada directory and UCAS financial aid pages. A read-only GitHub workflow runs weekly and offers a downloadable review artifact when enabled. API grants, general directory entries and social announcements are not automatically added as funded positions. Counts in the app describe the reviewed catalog, not total national availability. See HANDOFF for how to review and publish.

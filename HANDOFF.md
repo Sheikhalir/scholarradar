@@ -19,3 +19,10 @@ Keep stable IDs, and use one or more approved values from lib/browse.mjs for dis
 ## In-app user guide
 
 The collapsible How to use ScholarRadar guide above the section tabs covers browsing, funding labels, dates, the private tracker, and where to apply. It is available signed out, with native keyboard-accessible disclosure. Keep its labels in sync with the controls in `app/directory.tsx`.
+
+## Discovery operation
+
+1. Run `node scripts/discover.mjs --out discovery-review.json`. Use `--source nsf`, `--source educanada` or `--source ucas` to diagnose individual sources. Requests are bounded, do not follow redirects, and an error from one source does not stop the others. Sources are fixed and must be reviewed before adding new network destinations. If a provider refuses crawler access, leave it offline and use its official page manually.
+2. For LinkedIn and X, find public posts manually or via permitted search/APIs. Feed a JSON array of public post URLs with `--social file.json`; the importer normalizes and deduplicates links without scraping the platforms. Match the original announcement to its official lab or institution. Do not republish posts or assume funded admission. Put corroborating public posts in the catalog row’s social array.
+3. Analysts review the generated candidates, confirm degree, intake, country, amount, deadline and the public apply URL, then add or update rows in data/directory.json, preserving stable IDs. Country is where the program is based, not the applicant’s nationality. The pipeline never publishes automatically and takes no secrets or paid API credentials. For historical records, mark deadlines accurately rather than carrying dates into future cycles.
+4. Run `node scripts/review.mjs`, `node --test tests/*.test.mjs` and the production build. Deploy the reviewed directory intentionally. The weekly GitHub Actions workflow only creates a short-lived artifact; inspect both provider statuses and unverified leads in each run.

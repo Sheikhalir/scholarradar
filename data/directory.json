@@ -27,7 +27,9 @@
     ],
     "disciplines": [
       "Computing & Technology"
-    ]
+    ],
+    "country": "United States",
+    "social": []
   },
   {
     "id": "umn-data",
@@ -55,7 +57,9 @@
     "evidence": [],
     "disciplines": [
       "Computing & Technology"
-    ]
+    ],
+    "country": "United States",
+    "social": []
   },
   {
     "id": "siue-geo",
@@ -83,7 +87,9 @@
     "evidence": [],
     "disciplines": [
       "Other / Interdisciplinary"
-    ]
+    ],
+    "country": "United States",
+    "social": []
   },
   {
     "id": "lf-travel",
@@ -111,7 +117,9 @@
     "evidence": [],
     "disciplines": [
       "Computing & Technology"
-    ]
+    ],
+    "country": "International / varies",
+    "social": []
   },
   {
     "id": "oyw-summit",
@@ -139,7 +147,9 @@
     "evidence": [],
     "disciplines": [
       "Other / Interdisciplinary"
-    ]
+    ],
+    "country": "International / varies",
+    "social": []
   },
   {
     "id": "hpsf-access",
@@ -169,7 +179,9 @@
       "Science & Math",
       "Computing & Technology",
       "Engineering"
-    ]
+    ],
+    "country": "International / varies",
+    "social": []
   },
   {
     "id": "humphrey",
@@ -198,7 +210,9 @@
     "disciplines": [
       "Social Sciences & Education",
       "Other / Interdisciplinary"
-    ]
+    ],
+    "country": "International / varies",
+    "social": []
   },
   {
     "opening": null,
@@ -230,7 +244,9 @@
     "deadline": "December 1, 2026 · 11:59 pm Eastern",
     "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/economics",
     "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
-    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model"
+    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
+    "country": "United States",
+    "social": []
   },
   {
     "opening": "Mid-September, approximately September 15",
@@ -262,7 +278,9 @@
     "deadline": "December 15, 2026 · 11:59 pm Eastern",
     "source": "https://ece.princeton.edu/academics/graduate/apply",
     "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
-    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model"
+    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
+    "country": "United States",
+    "social": []
   },
   {
     "opening": null,
@@ -294,7 +312,9 @@
     "deadline": "December 15, 2026 · 11:59 pm Eastern",
     "source": "https://www.pacm.princeton.edu/graduate/graduate-training-opportunities",
     "apply": "https://gradschool.princeton.edu/admission-onboarding/apply",
-    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model"
+    "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
+    "country": "United States",
+    "social": []
   },
   {
     "opening": null,
@@ -323,7 +343,9 @@
     "deadline": "December 1, 2026 · cutoff time unverified",
     "source": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/",
     "details": "https://cals.cornell.edu/school-integrative-plant-science/degrees-programs/msphd-graduate-fields/sips-msphd-financial-support",
-    "apply": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/"
+    "apply": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/",
+    "country": "United States",
+    "social": []
   },
   {
     "opening": "March 9, 2026 · 8:00 am ET",
@@ -354,7 +376,9 @@
     "deadline": "June 19, 2026 · 5:00 pm ET",
     "source": "https://www.cdc.gov/eis/php/participants/",
     "apply": "https://www.cdc.gov/eis/php/participants/application.html",
-    "details": "https://www.cdc.gov/eis/php/participants/"
+    "details": "https://www.cdc.gov/eis/php/participants/",
+    "country": "International / varies",
+    "social": []
   },
   {
     "opening": null,
@@ -384,7 +408,9 @@
     "deadline": "October 15, 2026 · 11:59 pm ET",
     "source": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp",
     "apply": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp",
-    "details": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp"
+    "details": "https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp",
+    "country": "International / varies",
+    "social": []
   },
   {
     "id": "uf-health-services",
@@ -412,7 +438,9 @@
     "remaining": "Jan. 15 is the assistantship priority deadline; Jan. 31 is the application deadline for non-assistantship or part-time applicants. Confirm fees and any uncovered tuition.",
     "window": "Open",
     "evidence": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "country": "United States",
+    "social": []
   },
   {
     "id": "rochester-political-science",
@@ -440,7 +468,9 @@
     "remaining": "Application fee $70. Confirm award details and residual fees.",
     "window": "Open",
     "evidence": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "country": "United States",
+    "social": []
   },
   {
     "id": "utah-economics",
@@ -469,7 +499,9 @@
     "remaining": "Confirm current stipend and any student fees. The department recommends submitting by December 31.",
     "window": "Open",
     "evidence": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "country": "United States",
+    "social": []
   },
   {
     "id": "stony-brook-english",
@@ -499,7 +531,9 @@
     "evidence": [
       "https://www.stonybrook.edu/grad/admissions/apply-graduate-programs.html"
     ],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "country": "United States",
+    "social": []
   },
   {
     "id": "auburn-geosciences",
@@ -528,6 +562,378 @@
     "remaining": "January 15 is for teaching assistantship consideration; check the official program for remaining costs and other application dates.",
     "window": "Open",
     "evidence": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "country": "United States",
+    "social": []
+  },
+  {
+    "id": "ubc-civil",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Civil Engineering PhD",
+    "provider": "University of British Columbia",
+    "source": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-civil-engineering",
+    "apply": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-civil-engineering",
+    "details": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-civil-engineering",
+    "disciplines": [
+      "Engineering"
+    ],
+    "funding": "Minimum funding package",
+    "coverage": "UBC Vancouver publishes a CAD 40,000/year minimum for the first four years for full-time PhD students. This is not a tuition waiver.",
+    "deadline": "2027-01-31",
+    "opening": "July 1, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-31",
+    "start": "September 2027",
+    "academic": "Typical minimum B+ or equivalent. English proficiency when applicable. GRE optional.",
+    "technical": null,
+    "documents": "Transcripts and three references due February 15.",
+    "remaining": "Confirm tuition, fees and insurance against your offer.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "Canada",
+    "social": []
+  },
+  {
+    "id": "mcgill-civil",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Civil Engineering PhD",
+    "provider": "McGill University",
+    "source": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-phd",
+    "apply": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-phd",
+    "details": "https://www.mcgill.ca/engineering/students/graduate-students/funding",
+    "disciplines": [
+      "Engineering"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "Engineering PhD funding includes full tuition and at least CAD 20,000/year stipend for the first four years for accepted students.",
+    "deadline": "2027-01-01",
+    "opening": "September 15, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-01-01",
+    "start": "Fall 2027",
+    "academic": "English proficiency where applicable: IELTS 7 overall/6 each, or TOEFL iBT 94 with 20 each. See program for academic criteria.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Fees and insurance not specified in the funding summary.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "Canada",
+    "social": []
+  },
+  {
+    "id": "waterloo-mechatronics",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Mechanical & Mechatronics Engineering MASc",
+    "provider": "University of Waterloo",
+    "source": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/mechanical-and-mechatronics-engineering-master-applied",
+    "apply": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/mechanical-and-mechatronics-engineering-master-applied",
+    "details": "https://uwaterloo.ca/engineering/graduate-students/funding-scholarships-and-awards/minimum-funding-and-other-support",
+    "disciplines": [
+      "Engineering"
+    ],
+    "funding": "Minimum funding package",
+    "coverage": "At least CAD 18,000 annually for two years for eligible full-time MASc students in good standing. International adjustments can apply.",
+    "deadline": "2027-02-01",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-01",
+    "start": "September 2027",
+    "academic": "Relevant four-year degree and 75% average for internationally educated applicants. English proficiency where required.",
+    "technical": null,
+    "documents": "Two academic references, CV, statement and transcripts.",
+    "remaining": "Tuition is paid out of the package; verify your net costs.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "Canada",
+    "social": []
+  },
+  {
+    "id": "hust-cup-ms",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Chinese University Program scholarship",
+    "provider": "Huazhong University of Science and Technology",
+    "source": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+    "apply": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+    "details": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+    "disciplines": [
+      "Other / Interdisciplinary"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Selected students receive tuition, accommodation, stipend and medical insurance.",
+    "deadline": "2027-02-25",
+    "opening": "November 1, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-25",
+    "start": "2027 intake",
+    "academic": "Bachelor’s degree, under age 35. GPA 3.0/4 or accepted equivalent. English or Chinese language requirements depend on program.",
+    "technical": null,
+    "documents": "Diplomas, transcripts, CV, two references, proposal, introduction video and sample.",
+    "remaining": "CNY 800 application fee.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": []
+  },
+  {
+    "id": "sufe-csc-ms",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Chinese Government Scholarship (Type B)",
+    "provider": "Shanghai University of Finance and Economics",
+    "source": "https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm",
+    "apply": "https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm",
+    "details": "https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm",
+    "disciplines": [
+      "Business & Economics"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Competitive tuition, campus accommodation and health coverage, with CNY 3,000 monthly stipend.",
+    "deadline": "2027-02-28",
+    "opening": "December 1, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-28",
+    "start": "2027 intake",
+    "academic": "Bachelor’s; generally under 35. Non-Chinese citizenship, strong academic record and program language proof.",
+    "technical": null,
+    "documents": "Conditional offer after interview is required before submission of the scholarship form.",
+    "remaining": "CNY 830 for Chinese-taught or 1,660 for English-taught programs.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": []
+  },
+  {
+    "id": "ucas-ans0-ms",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "CAS-ANSO Scholarship",
+    "provider": "University of Chinese Academy of Sciences",
+    "source": "https://english.ucas.edu.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas",
+    "apply": "https://english.ucas.edu.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas",
+    "details": "https://english.ucas.edu.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas",
+    "disciplines": [
+      "Science & Math",
+      "Other / Interdisciplinary"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Competitive full support. Travel and continued funding depend on award conditions.",
+    "deadline": "2027-02-28",
+    "opening": "November 17, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-28",
+    "start": "2027 intake",
+    "academic": "Bachelor’s; born on or after January 1, 1997. Non-Chinese citizenship. English or Chinese proficiency as applicable.",
+    "technical": null,
+    "documents": "Submit application and references by the Beijing-time deadline.",
+    "remaining": "Confirm travel conditions and award terms.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": []
+  },
+  {
+    "id": "hust-cup-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Chinese University Program scholarship",
+    "provider": "Huazhong University of Science and Technology",
+    "source": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+    "apply": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+    "details": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+    "disciplines": [
+      "Other / Interdisciplinary"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Selected students receive tuition, accommodation, stipend and medical insurance.",
+    "deadline": "2027-02-25",
+    "opening": "November 1, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-25",
+    "start": "2027 intake",
+    "academic": "Master’s degree, under age 40. GPA 3.0/4 or accepted equivalent. English or Chinese language requirements depend on program.",
+    "technical": null,
+    "documents": "Diplomas, transcripts, CV, two references, proposal, introduction video and sample.",
+    "remaining": "CNY 800 application fee.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": []
+  },
+  {
+    "id": "sufe-csc-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Chinese Government Scholarship (Type B)",
+    "provider": "Shanghai University of Finance and Economics",
+    "source": "https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm",
+    "apply": "https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm",
+    "details": "https://intlstu.sufe.edu.cn/2d/f8/c12474a208376/page.htm",
+    "disciplines": [
+      "Business & Economics"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Competitive tuition, campus accommodation and health coverage, with CNY 3,500 monthly stipend.",
+    "deadline": "2027-02-28",
+    "opening": "December 1, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-28",
+    "start": "2027 intake",
+    "academic": "Master’s; generally under 40. Non-Chinese citizenship, strong academic record and program language proof.",
+    "technical": null,
+    "documents": "Conditional offer after interview is required before submission of the scholarship form.",
+    "remaining": "CNY 830 for Chinese-taught or 1,660 for English-taught programs.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": []
+  },
+  {
+    "id": "ucas-ans0-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "CAS-ANSO Scholarship",
+    "provider": "University of Chinese Academy of Sciences",
+    "source": "https://english.ucas.edu.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas",
+    "apply": "https://english.ucas.edu.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas",
+    "details": "https://english.ucas.edu.cn/index.php/admission/international-students/financial-aid/6825-cas-anso-scholarship-2027-call-for-applications-to-study-at-ucas",
+    "disciplines": [
+      "Science & Math",
+      "Other / Interdisciplinary"
+    ],
+    "funding": "Competitive scholarship",
+    "coverage": "Competitive full support. Travel and continued funding depend on award conditions.",
+    "deadline": "2027-02-28",
+    "opening": "November 17, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2027-02-28",
+    "start": "2027 intake",
+    "academic": "Master’s; born on or after January 1, 1992. Non-Chinese citizenship. English or Chinese proficiency as applicable.",
+    "technical": null,
+    "documents": "Submit application and references by the Beijing-time deadline.",
+    "remaining": "Confirm travel conditions and award terms.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": []
+  },
+  {
+    "id": "cuhksz-sail-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Funded speech and multimodal AI PhDs",
+    "provider": "CUHK-Shenzhen · SAIL Lab",
+    "source": "https://xiaoxue1117.github.io/",
+    "apply": "https://xiaoxue1117.github.io/",
+    "details": "https://sai.cuhk.edu.cn/en/teacher/322",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "funding": "Funded PhD opening",
+    "coverage": "The professor advertises fully funded PhD recruiting; funding breakdown not stated. No master’s package verified.",
+    "deadline": "No fixed deadline verified",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": "Fall 2027",
+    "academic": "Check formal graduate admission requirements.",
+    "technical": "Speech/audio, multimodal or trustworthy AI research fit.",
+    "documents": null,
+    "remaining": "Confirm individual terms and Fall deadline.",
+    "window": "Not announced",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "China",
+    "social": [
+      "https://www.linkedin.com/posts/xiaoxue-gao-ab2095170_phd-phdposition-fullyfundedphd-activity-7501155240243585024-bu3m"
+    ]
+  },
+  {
+    "id": "umanitoba-hydro-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Two funded hydroclimate PhD positions",
+    "provider": "University of Manitoba · Hydroclimate–Society Lab",
+    "source": "https://hc2x.github.io/join/",
+    "apply": "https://hc2x.github.io/join/",
+    "details": "https://hc2x.github.io/join/",
+    "disciplines": [
+      "Science & Math",
+      "Agriculture & Environment"
+    ],
+    "funding": "Funded PhD opening",
+    "coverage": "Two four-year funded PhD positions advertised. The lab lists climate modeling and crop yield tracks; confirm the offer amount.",
+    "deadline": "No fixed deadline verified",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": null,
+    "start": "September 2027",
+    "academic": "See the university’s PhD admissions requirements.",
+    "technical": "Climate datasets/geospatial analysis or Earth observation/ML; Python relevant.",
+    "documents": "Submit the lab form, then the university application if directed.",
+    "remaining": "Priority date November 16, 2026 has passed; lab states rolling until filled.",
+    "window": "Rolling",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "Canada",
+    "social": [
+      "https://www.linkedin.com/posts/donghoon-lee-dr_two-funded-phd-positions-fall-2027-activity-7498590323812487169-4liH"
+    ]
+  },
+  {
+    "id": "umd-coastal-phd",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "title": "Funded Coastal Geography PhD openings",
+    "provider": "University of Maryland",
+    "source": "https://csdms.colorado.edu/wiki/Jobs%3AJob-02079",
+    "apply": "https://csdms.colorado.edu/wiki/Jobs%3AJob-02079",
+    "details": "https://geog.umd.edu/facultyprofile/xie/danghan",
+    "disciplines": [
+      "Science & Math",
+      "Agriculture & Environment"
+    ],
+    "funding": "Funded PhD opening",
+    "coverage": "One or two advertised PhD places; TA or RA support with stipend and tuition remission.",
+    "deadline": "2026-12-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "closingDate": "2026-12-15",
+    "start": "Fall 2027",
+    "academic": "Check formal university admission requirements.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Confirm fees, insurance and exact cutoff time.",
+    "window": "Open",
+    "evidence": [],
+    "verified": "2026-12-15",
+    "country": "United States",
+    "social": [
+      "https://www.linkedin.com/posts/danghan-xie-138b69125_umdcoastalphdfall2027-activity-7494018767136649216-ZFnt"
+    ]
   }
 ]

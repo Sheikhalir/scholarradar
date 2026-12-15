@@ -1,0 +1,22 @@
+name: Check graduate funding sources
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '28 8 * * 2'
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch allowed sources to a review queue
+        run: node scripts/discover.mjs --out discovery-review.json
+        continue-on-error: true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: discovery-review
+          path: discovery-review.json
+          if-no-files-found: error
+          retention-days: 14

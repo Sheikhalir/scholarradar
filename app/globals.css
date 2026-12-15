@@ -2,3 +2,5 @@
 .browse{max-width:32rem;margin:1.4rem 0 1rem}.browse select{border:1.5px solid #286364}.tools{display:flex;align-items:center;gap:1rem;margin:1rem 0}.tools label{display:flex;align-items:center;flex:initial;font-weight:400}.tools input{width:auto}.tools button{font-size:.88rem}details{border-top:1px solid #dbe4e4;margin:1rem 0;padding-top:.6rem}summary{cursor:pointer;color:#15535c;font-weight:600}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin:.85rem 0}dt{font-weight:650}dd{margin:0;color:#3c535d}.filters label{min-width:9rem}@media(max-width:650px){.filters label{min-width:0}.filters label:first-child{grid-column:auto}}
 
 .user-guide{margin:0 0 1.25rem;padding:.85rem 1rem;border:1px solid #d7dfe6;border-radius:.75rem}.user-guide summary{font-size:1rem;font-weight:650;cursor:pointer}.user-guide ol{margin:.75rem 0 .25rem;padding-inline-start:1.45rem;max-width:72ch}.user-guide li+li{margin-top:.6rem}
+
+.browse{display:flex;flex-wrap:wrap;gap:.75rem 1rem}.browse label{flex:1 1 14rem;min-width:0}
