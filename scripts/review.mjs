@@ -9,6 +9,7 @@ if(!["Open","Closed","Rolling","Not announced"].includes(r.window))throw Error("
 for(const key of ["opensAt","closesAt"])if(r[key]&&(!/(Z|[+-]\d{2}:\d{2})$/.test(r[key])||!Number.isFinite(Date.parse(r[key]))))throw Error("Invalid instant "+r.id);
 if(r.section==="Graduate Funding"&&!countries.includes(r.country))throw Error("Invalid catalog country "+r.id);
 if(!Array.isArray(r.social)||r.social.some(u=>!socialURL(u)))throw Error("Invalid social evidence "+r.id);
+if(r.university&&(!r.region||!Array.isArray(r.programs)||!r.programs.length||r.programs.some(p=>typeof p!=="string"||p.trim()!==p||!p)))throw Error("University record missing region or program tags "+r.id);
 if(ids.has(r.id))throw Error("Duplicate "+r.id);ids.add(r.id);
 for(const key of ["source","apply","details"])if(!URL.canParse(r[key])||new URL(r[key]).protocol!=="https:")throw Error("Invalid HTTPS URL");
 if(!/^\d{4}-\d\d-\d\d$/.test(r.verified)||r.verified>today)throw Error("Invalid review date "+r.id);

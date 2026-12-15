@@ -30,3 +30,5 @@ The collapsible How to use ScholarRadar guide above the section tabs covers brow
 ## University directory and timelines
 
 The Universities tab groups named programs and lab openings by institution; country and discipline can be selected without a keyword. General scholarship routes remain in Graduate Funding. Mark a record with the canonical university name using the optional `university` field only when a specific degree or lab opening is supported by sources. Discovery also checks four approved university admissions pages in the three countries and records raw date signals and source hashes. Review these for the correct intake and time zone; results never overwrite catalog deadlines automatically.
+
+University program records carry reviewed subject tags and a state/province. Filter by a subject such as Machine Learning without entering a keyword, and combine with country, region, degree, and funding. The optional published-decision filter never infers processing speed from deadlines. Leave decisionTimeline empty unless the institution publishes an applicable timeframe for that program.

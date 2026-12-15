@@ -23,14 +23,22 @@
     "remaining": "Student fees and insurance. Summer salary and future appointment rates require confirmation.",
     "window": "Not announced",
     "evidence": [
-      "https://www.wiu.edu/graduate_studies/international/faqapplyingforga.php"
+      "https://www.wiu.edu/graduate_studies/international/faqapplyingforga.php",
+      "https://www.wiu.edu/cbt/computer_science/graduate.php"
     ],
     "disciplines": [
       "Computing & Technology"
     ],
     "country": "United States",
     "social": [],
-    "university": "Western Illinois University"
+    "university": "Western Illinois University",
+    "region": "Illinois",
+    "programs": [
+      "Artificial Intelligence",
+      "Computer Science",
+      "Machine Learning"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "umn-data",
@@ -61,7 +69,13 @@
     ],
     "country": "United States",
     "social": [],
-    "university": "University of Minnesota"
+    "university": "University of Minnesota",
+    "region": "Minnesota",
+    "programs": [
+      "Computer Science",
+      "Data Systems"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "siue-geo",
@@ -249,7 +263,12 @@
     "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
     "country": "United States",
     "social": [],
-    "university": "Princeton University"
+    "university": "Princeton University",
+    "region": "New Jersey",
+    "programs": [
+      "Economics"
+    ],
+    "decisionTimeline": null
   },
   {
     "opening": "Mid-September, approximately September 15",
@@ -284,7 +303,12 @@
     "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
     "country": "United States",
     "social": [],
-    "university": "Princeton University"
+    "university": "Princeton University",
+    "region": "New Jersey",
+    "programs": [
+      "Electrical and Computer Engineering"
+    ],
+    "decisionTimeline": null
   },
   {
     "opening": null,
@@ -319,7 +343,12 @@
     "details": "https://gradschool.princeton.edu/financial-support/financial-support-model",
     "country": "United States",
     "social": [],
-    "university": "Princeton University"
+    "university": "Princeton University",
+    "region": "New Jersey",
+    "programs": [
+      "Applied Mathematics"
+    ],
+    "decisionTimeline": null
   },
   {
     "opening": null,
@@ -351,7 +380,13 @@
     "apply": "https://gradschool.cornell.edu/academic-progress/degrees-fields/cugradfos/",
     "country": "United States",
     "social": [],
-    "university": "Cornell University"
+    "university": "Cornell University",
+    "region": "New York",
+    "programs": [
+      "Horticulture",
+      "Plant Science"
+    ],
+    "decisionTimeline": null
   },
   {
     "opening": "March 9, 2026 · 8:00 am ET",
@@ -447,7 +482,13 @@
     "verified": "2026-12-15",
     "country": "United States",
     "social": [],
-    "university": "University of Florida"
+    "university": "University of Florida",
+    "region": "Florida",
+    "programs": [
+      "Public Health",
+      "Health Services Research"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "rochester-political-science",
@@ -478,7 +519,12 @@
     "verified": "2026-12-15",
     "country": "United States",
     "social": [],
-    "university": "University of Rochester"
+    "university": "University of Rochester",
+    "region": "New York",
+    "programs": [
+      "Political Science"
+    ],
+    "decisionTimeline": "Usually several weeks after the application deadline; decisions can take longer and are released in batches."
   },
   {
     "id": "utah-economics",
@@ -510,7 +556,12 @@
     "verified": "2026-12-15",
     "country": "United States",
     "social": [],
-    "university": "University of Utah"
+    "university": "University of Utah",
+    "region": "Utah",
+    "programs": [
+      "Economics"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "stony-brook-english",
@@ -543,7 +594,12 @@
     "verified": "2026-12-15",
     "country": "United States",
     "social": [],
-    "university": "Stony Brook University"
+    "university": "Stony Brook University",
+    "region": "New York",
+    "programs": [
+      "English Literature"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "auburn-geosciences",
@@ -575,7 +631,14 @@
     "verified": "2026-12-15",
     "country": "United States",
     "social": [],
-    "university": "Auburn University"
+    "university": "Auburn University",
+    "region": "Alabama",
+    "programs": [
+      "Geology",
+      "Geography",
+      "Environmental Studies"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "ubc-civil",
@@ -606,7 +669,12 @@
     "verified": "2026-12-15",
     "country": "Canada",
     "social": [],
-    "university": "University of British Columbia"
+    "university": "University of British Columbia",
+    "region": "British Columbia",
+    "programs": [
+      "Civil Engineering"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "mcgill-civil",
@@ -637,7 +705,12 @@
     "verified": "2026-12-15",
     "country": "Canada",
     "social": [],
-    "university": "McGill University"
+    "university": "McGill University",
+    "region": "Quebec",
+    "programs": [
+      "Civil Engineering"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "waterloo-mechatronics",
@@ -668,7 +741,13 @@
     "verified": "2026-12-15",
     "country": "Canada",
     "social": [],
-    "university": "University of Waterloo"
+    "university": "University of Waterloo",
+    "region": "Ontario",
+    "programs": [
+      "Mechanical Engineering",
+      "Mechatronics"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "hust-cup-ms",
@@ -883,7 +962,15 @@
     "social": [
       "https://www.linkedin.com/posts/xiaoxue-gao-ab2095170_phd-phdposition-fullyfundedphd-activity-7501155240243585024-bu3m"
     ],
-    "university": "CUHK-Shenzhen"
+    "university": "CUHK-Shenzhen",
+    "region": "Guangdong",
+    "programs": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Natural Language Processing",
+      "Speech and Audio AI"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "umanitoba-hydro-phd",
@@ -917,7 +1004,14 @@
     "social": [
       "https://www.linkedin.com/posts/donghoon-lee-dr_two-funded-phd-positions-fall-2027-activity-7498590323812487169-4liH"
     ],
-    "university": "University of Manitoba"
+    "university": "University of Manitoba",
+    "region": "Manitoba",
+    "programs": [
+      "Climate Science",
+      "Machine Learning",
+      "Geospatial Science"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "umd-coastal-phd",
@@ -951,7 +1045,13 @@
     "social": [
       "https://www.linkedin.com/posts/danghan-xie-138b69125_umdcoastalphdfall2027-activity-7494018767136649216-ZFnt"
     ],
-    "university": "University of Maryland"
+    "university": "University of Maryland",
+    "region": "Maryland",
+    "programs": [
+      "Geography",
+      "Environmental Studies"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "csu-cs-silk-road",
@@ -984,7 +1084,12 @@
       "https://intl.csu.edu.cn/info/1140/4042.htm"
     ],
     "social": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "region": "Hunan",
+    "programs": [
+      "Computer Science"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "tsinghua-advanced-ms",
@@ -1014,10 +1119,17 @@
     "apply": "https://ac.cs.tsinghua.edu.cn/application.html",
     "details": "https://ac.cs.tsinghua.edu.cn/application.html",
     "evidence": [
-      "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm"
+      "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+      "https://ac.cs.tsinghua.edu.cn/curriculum.html"
     ],
     "social": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "region": "Beijing",
+    "programs": [
+      "Computer Science",
+      "Machine Learning"
+    ],
+    "decisionTimeline": null
   },
   {
     "id": "tsinghua-advanced-phd",
@@ -1047,9 +1159,16 @@
     "apply": "https://ac.cs.tsinghua.edu.cn/application.html",
     "details": "https://ac.cs.tsinghua.edu.cn/application.html",
     "evidence": [
-      "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm"
+      "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+      "https://ac.cs.tsinghua.edu.cn/curriculum.html"
     ],
     "social": [],
-    "verified": "2026-12-15"
+    "verified": "2026-12-15",
+    "region": "Beijing",
+    "programs": [
+      "Computer Science",
+      "Machine Learning"
+    ],
+    "decisionTimeline": null
   }
 ]

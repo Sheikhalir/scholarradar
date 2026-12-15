@@ -27,3 +27,8 @@ test("timeline dates are review hints, not verified openings",async()=>{
  assert.deepEqual(r.dateSignals,["February 27, 2027"]);
  assert.equal(r.verifiedOpening,false);
 });
+test("specific subject, region and decision filters compose independently of keyword",()=>{
+ const filters={discipline:"All",country:"Canada",category:"All",fund:"All",status:"All",search:"",program:"Machine Learning",region:"Manitoba",decisionOnly:false};
+ const r={country:"Canada",region:"Manitoba",programs:["Machine Learning","Climate Science"],disciplines:["Science"],title:"Climate Lab"};
+ assert.equal(matches(r,filters),true);assert.equal(matches(r,{...filters,decisionOnly:true}),false);assert.equal(matches(r,{...filters,region:"Ontario"}),false);assert.equal(matches(r,{...filters,program:"Deep Learning"}),false);
+});
