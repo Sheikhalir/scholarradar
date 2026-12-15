@@ -38,7 +38,8 @@
       "Computer Science",
       "Machine Learning"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "149772"
   },
   {
     "id": "umn-data",
@@ -75,7 +76,8 @@
       "Computer Science",
       "Data Systems"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "174066"
   },
   {
     "id": "siue-geo",
@@ -268,7 +270,8 @@
     "programs": [
       "Economics"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "186131"
   },
   {
     "opening": "Mid-September, approximately September 15",
@@ -308,7 +311,9 @@
     "programs": [
       "Electrical and Computer Engineering"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "186131",
+    "admissionVerified": true
   },
   {
     "opening": null,
@@ -348,7 +353,9 @@
     "programs": [
       "Applied Mathematics"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "186131",
+    "admissionVerified": true
   },
   {
     "opening": null,
@@ -386,7 +393,8 @@
       "Horticulture",
       "Plant Science"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "190415"
   },
   {
     "opening": "March 9, 2026 · 8:00 am ET",
@@ -488,7 +496,9 @@
       "Public Health",
       "Health Services Research"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "134130",
+    "admissionVerified": true
   },
   {
     "id": "rochester-political-science",
@@ -524,7 +534,9 @@
     "programs": [
       "Political Science"
     ],
-    "decisionTimeline": "Usually several weeks after the application deadline; decisions can take longer and are released in batches."
+    "decisionTimeline": "Usually several weeks after the application deadline; decisions can take longer and are released in batches.",
+    "unitid": "195030",
+    "admissionVerified": true
   },
   {
     "id": "utah-economics",
@@ -561,7 +573,9 @@
     "programs": [
       "Economics"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "230764",
+    "admissionVerified": true
   },
   {
     "id": "stony-brook-english",
@@ -599,7 +613,9 @@
     "programs": [
       "English Literature"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "196097",
+    "admissionVerified": true
   },
   {
     "id": "auburn-geosciences",
@@ -638,7 +654,9 @@
       "Geography",
       "Environmental Studies"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "100858",
+    "admissionVerified": true
   },
   {
     "id": "ubc-civil",
@@ -1051,7 +1069,8 @@
       "Geography",
       "Environmental Studies"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "unitid": "163286"
   },
   {
     "id": "csu-cs-silk-road",
@@ -1170,5 +1189,358 @@
       "Machine Learning"
     ],
     "decisionTimeline": null
+  },
+  {
+    "id": "uta-social-work",
+    "unitid": "228769",
+    "country": "United States",
+    "province": null,
+    "region": "Texas",
+    "university": "University of Texas at Arlington",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of Texas at Arlington",
+    "title": "Social Work PhD",
+    "disciplines": [
+      "Social Sciences & Education"
+    ],
+    "programs": [
+      "Social Work"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "The department advertises $33,500 annual support including assistantship and fellowship funding, full tuition and individual health insurance. Confirm award duration.",
+    "deadline": "February 16, 2027 · early review January 4",
+    "closingDate": "2027-02-16",
+    "opening": "August 1, 2026",
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Master’s degree required. GRE not considered.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://www.uta.edu/academics/schools-colleges/social-work/programs/phd/phd-admissions",
+    "apply": "https://www.uta.edu/academics/schools-colleges/social-work/programs/phd/phd-admissions",
+    "details": "https://www.uta.edu/academics/schools-colleges/social-work/programs/phd/phd-admissions",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "uo-math",
+    "unitid": "209551",
+    "country": "United States",
+    "province": null,
+    "region": "Oregon",
+    "university": "University of Oregon",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of Oregon",
+    "title": "Mathematics PhD",
+    "disciplines": [
+      "Science & Math"
+    ],
+    "programs": [
+      "Mathematics"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "The department typically supports its admitted cohort through graduate employee positions with tuition waiver, a stipend and health insurance.",
+    "deadline": "January 15, 2027",
+    "closingDate": "2027-01-15",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Bachelor’s by end of summer; adequate mathematics training. Math subject GRE recommended, not required.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://naturalsciences.uoregon.edu/mathematics/apply/graduate-admissions",
+    "apply": "https://naturalsciences.uoregon.edu/mathematics/apply/graduate-admissions",
+    "details": "https://naturalsciences.uoregon.edu/mathematics/apply/graduate-admissions",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "ku-higher-ed",
+    "unitid": "155317",
+    "country": "United States",
+    "province": null,
+    "region": "Kansas",
+    "university": "University of Kansas",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "provider": "University of Kansas",
+    "title": "Higher Education Administration MSE",
+    "disciplines": [
+      "Social Sciences & Education"
+    ],
+    "programs": [
+      "Higher Education Administration"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "A qualifying assistantship includes a full tuition waiver, stipend and health insurance benefits. Student fees are separate. An assistantship is not guaranteed.",
+    "deadline": "May 5, 2027 · priority January 6 for full-time applicants",
+    "closingDate": "2027-05-05",
+    "opening": "September 8, 2026 (university application)",
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Bachelor’s or equivalent. Full-time enrollment requires qualifying support.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://elps.ku.edu/academics/higher-education-administration/masters/details",
+    "apply": "https://elps.ku.edu/academics/higher-education-administration/masters/details",
+    "details": "https://elps.ku.edu/academics/higher-education-administration/masters/details",
+    "evidence": [
+      "https://gradapply.ku.edu/graduate-application-faqs-ku-admissions-support"
+    ],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "uw-materials",
+    "unitid": "236948",
+    "country": "United States",
+    "province": null,
+    "region": "Washington",
+    "university": "University of Washington",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of Washington",
+    "title": "Materials Science and Engineering PhD",
+    "disciplines": [
+      "Engineering"
+    ],
+    "programs": [
+      "Materials Science and Engineering"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Research or teaching assistantships, fellowships and other support may be offered. Adviser funding and progress affect support.",
+    "deadline": "January 5, 2027 · 11:59 pm Pacific",
+    "closingDate": "2027-01-05",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": "2027-01-05T23:59:00-08:00",
+    "start": "Fall 2027",
+    "academic": "Relevant four-year bachelor’s or equivalent; minimum 3.0 cumulative or in the final 60 semester credits. Master’s preferred, not required. GRE optional.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://mse.washington.edu/admission/phd",
+    "apply": "https://mse.washington.edu/admission/phd",
+    "details": "https://mse.washington.edu/admission/phd",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "az-sociology",
+    "unitid": "104179",
+    "country": "United States",
+    "province": null,
+    "region": "Arizona",
+    "university": "University of Arizona",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of Arizona",
+    "title": "Sociology PhD",
+    "disciplines": [
+      "Social Sciences & Education"
+    ],
+    "programs": [
+      "Sociology"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Half-time assistantships for eligible entrants without an MA provide a stipend and nonresident tuition waiver, not necessarily a complete fee waiver.",
+    "deadline": "January 5, 2027",
+    "closingDate": "2027-01-05",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Check doctoral and English-language requirements.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://sociology.arizona.edu/graduate/apply",
+    "apply": "https://sociology.arizona.edu/graduate/apply",
+    "details": "https://sociology.arizona.edu/graduate/apply",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "uga-geology-ms",
+    "unitid": "139959",
+    "country": "United States",
+    "province": null,
+    "region": "Georgia",
+    "university": "University of Georgia",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "provider": "University of Georgia",
+    "title": "Geology MS",
+    "disciplines": [
+      "Science & Math"
+    ],
+    "programs": [
+      "Geology"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "The department says admitted graduate students are supported by teaching or research assistantships. Teaching assistant support normally lasts two years for the MS and includes a tuition waiver.",
+    "deadline": "January 1, 2027",
+    "closingDate": "2027-01-01",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Transcripts, CV, purpose statement and references. GRE is not accepted.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://geology.uga.edu/prospective-graduate-students",
+    "apply": "https://geology.uga.edu/prospective-graduate-students",
+    "details": "https://geology.uga.edu/prospective-graduate-students",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "uga-geology-phd",
+    "unitid": "139959",
+    "country": "United States",
+    "province": null,
+    "region": "Georgia",
+    "university": "University of Georgia",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of Georgia",
+    "title": "Geology PhD",
+    "disciplines": [
+      "Science & Math"
+    ],
+    "programs": [
+      "Geology"
+    ],
+    "funding": "Full doctoral funding",
+    "coverage": "The department says admitted graduate students are supported by a teaching or research assistantship. Teaching assistant support normally lasts four years for the PhD and includes tuition waiver.",
+    "deadline": "January 1, 2027",
+    "closingDate": "2027-01-01",
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Transcripts, CV, purpose statement and references. GRE is not accepted.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://geology.uga.edu/prospective-graduate-students",
+    "apply": "https://geology.uga.edu/prospective-graduate-students",
+    "details": "https://geology.uga.edu/prospective-graduate-students",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "uncc-geography",
+    "unitid": "199139",
+    "country": "United States",
+    "province": null,
+    "region": "North Carolina",
+    "university": "University of North Carolina at Charlotte",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of North Carolina at Charlotte",
+    "title": "Geography PhD",
+    "disciplines": [
+      "Agriculture & Environment"
+    ],
+    "programs": [
+      "Geography"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Available assistantships advertise $22,500 over nine months plus tuition and health insurance support for eligible recipients.",
+    "deadline": "Before February 15, 2027 · funding priority; final deadline not confirmed",
+    "closingDate": null,
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "GRE optional; check the department’s graduate admission criteria.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://geoearth.charlotte.edu/graduate-programs/phd-geography",
+    "apply": "https://geoearth.charlotte.edu/graduate-programs/phd-geography",
+    "details": "https://geoearth.charlotte.edu/graduate-programs/phd-geography",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
+  },
+  {
+    "id": "ou-mathematics",
+    "unitid": "207500",
+    "country": "United States",
+    "province": null,
+    "region": "Oklahoma",
+    "university": "University of Oklahoma",
+    "section": "Graduate Funding",
+    "category": "PhD",
+    "provider": "University of Oklahoma",
+    "title": "Mathematics PhD",
+    "disciplines": [
+      "Science & Math"
+    ],
+    "programs": [
+      "Mathematics"
+    ],
+    "funding": "Competitive TA/RA",
+    "coverage": "Qualifying assistantships include stipend, tuition waiver and basic health insurance. Fees remain.",
+    "deadline": "January 15, 2027 · full consideration; later review until filled",
+    "closingDate": null,
+    "opening": null,
+    "opensAt": null,
+    "closesAt": null,
+    "start": "Fall 2027",
+    "academic": "Apply through the MA route for PhD consideration if you lack a mathematics master’s degree. GRE optional.",
+    "technical": null,
+    "documents": null,
+    "remaining": "Check the written funding offer for expenses not covered.",
+    "decisionTimeline": null,
+    "window": "Open",
+    "source": "https://math.ou.edu/graduate/admissions",
+    "apply": "https://math.ou.edu/graduate/admissions",
+    "details": "https://math.ou.edu/graduate/admissions",
+    "evidence": [],
+    "social": [],
+    "verified": "2026-12-15",
+    "admissionVerified": true
   }
 ]
