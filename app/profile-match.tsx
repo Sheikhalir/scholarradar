@@ -6,13 +6,7 @@ import {rankProfile} from "../lib/profile-match.mjs";
 const initial={degree:"Master’s", prior:"", discipline:"", subject:"", destination:"",citizenship:"",gpa:""};
 type Profile=typeof initial;
 const key="scholarradar-match-profile-v1";
-const constraints:Record<string,object>={
- "iowa-cs-phd":{minimumGpa4:3},
- "hust-cup-ms":{minimumGpa4:3},
- "hust-cup-phd":{minimumGpa4:3,priorDegree:"Master’s"},
- "csu-cs-silk-road":{eligibleLeadCitizenship:"Pakistan"},
-};
-const reviewed=records.map(r=>({...r,eligibility:constraints[r.id]}));
+const reviewed=records;
 const places=[...new Set(reviewed.filter(x=>x.section==="Graduate Funding").map(r=>r.country))].sort();
 const subjects=[...new Set(reviewed.flatMap(r=>"programs" in r?r.programs||[]:[]))].sort();
 export default function ProfileMatch(){
@@ -33,8 +27,8 @@ export default function ProfileMatch(){
  <label>GPA out of 4.0 (optional)<input type="number" min="0" max="4" step="0.01" value={form.gpa} onChange={e=>change("gpa",e.target.value)}/></label>
  </div><div className="tools"><button type="submit">Find my matches</button><button type="button" onClick={clear}>Clear profile</button><label><input type="checkbox" checked={remember} onChange={e=>{M(e.target.checked);if(!e.target.checked)try{localStorage.removeItem(key)}catch{}}}/> Remember on this device</label></div>
  <p className="meta">No name or documents needed. Information stays in this browser and is not sent to universities.</p></form>{note&&<p role="status">{note}</p>}
- {used&&<div className="university-list" aria-label="Ranked opportunities"><p role="status">{results.length} reviewed matches. Unverified requirements are not counted as met.</p>
+ {used&&<div className="university-list" aria-label="Ranked opportunities"><p role="status">{results.length} reviewed matches. Subject fit, eligibility and first-term funding are separate. A high fit score does not override an eligibility warning.</p>
  {!results.length&&<p>Try a broader discipline, subject or country.</p>}
- {results.map(({r,status,score,tier,reasons,matchesSubject,fitField},i)=><article key={r.id}><div className="meta">#{i+1} · {["Review first","Prepare for opening","Confirm dates","Check eligibility or closed"][tier]} · {score}% profile fit</div><h2>{r.title}</h2><p>{r.provider} · {r.country} · {r.category}</p><p>{status} · {r.funding} · {r.deadline}</p>{(matchesSubject||fitField)&&<p className="meta">{matchesSubject?"Subject match":"Discipline match"}</p>}{reasons.map((s:string)=><p key={s}>{s}</p>)}<details><summary>Eligibility and funding details</summary><p>{r.academic||"Academic requirements not verified."}</p>{r.technical&&<p>{r.technical}</p>}<p>{r.coverage}</p>{r.remaining&&<p>Remaining costs: {r.remaining}</p>}</details><p><a href={r.source}>Official source</a> · <a href={r.apply||r.source}>Application page</a></p></article>)}</div>}
+ {results.map(({r,status,score,tier,reasons,eligibility,fundingTiming,subjectFit},i)=><article key={r.id}><div className="meta">#{i+1} · {["Review first","Prepare for opening","Confirm dates","Closed or condition not met","Confirm before paying"][tier]} · {score}% profile fit</div><h2>{r.title}</h2><p>{r.provider} · {r.country} · {r.category}</p><p>{status} · {r.funding} · {r.deadline}</p><p><strong>Subject:</strong> {subjectFit} · <strong>Eligibility:</strong> {eligibility}</p><p><strong>First-term funding:</strong> {fundingTiming}</p>{reasons.map((s:string)=><p key={s}>{s}</p>)}<details><summary>Eligibility and funding details</summary><p>{r.academic||"Academic requirements not verified."}</p>{r.technical&&<p>{r.technical}</p>}<p>{r.coverage}</p>{r.remaining&&<p>Remaining costs: {r.remaining}</p>}</details><p><a href={r.source}>Official source</a> · <a href={r.apply||r.source}>Application page</a></p></article>)}</div>}
  </section>
 }

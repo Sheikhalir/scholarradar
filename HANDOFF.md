@@ -52,3 +52,5 @@ Profile Match lives in `app/profile-match.tsx` and `lib/profile-match.mjs`. For 
 If publisher egress or an upstream layout prevents live retrieval, the API serves the labeled `data/faculty-snapshot.json` snapshot verified 2026-12-16 from those same department sources. It is not represented as a live response. Refresh by parsing current official directories, inspecting counts and field boundaries, and updating the verification date.
 
 Faculty coverage also includes Peking Computer Science's AI and Software Engineering research groups and Stanford Computer Science. The Peking groups can overlap. Stanford's directory does not list contact fields: leave them blank and link to the official profiles.
+
+Profile Match admissions prerequisites now live in each program's `eligibility` object in `data/directory.json`. Distinguish hard minimums from published discretionary exceptions; do not treat a GPA exception, professor approval or an assistantship open to applicants as guaranteed. `firstTermFunding` carries separately sourced funding timing. Test the 2.81 and 1.00 profiles in `tests/profile-faculty.test.mjs`.

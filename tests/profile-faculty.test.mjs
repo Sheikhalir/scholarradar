@@ -9,7 +9,7 @@ test('profile fit prioritizes open listings without treating missing thresholds 
  const rows=rankProfile([base,{...base,id:'b',funding:'Funded PhD opening',eligibility:{minimumGpa4:3}},{...base,id:'c',window:'Closed'},{...base,id:'d',country:'Canada'}],p,now);
  assert.deepEqual(rows.map(x=>x.r.id),['a','b','c']);
  assert.equal(rows[0].tier,0);assert.equal(rows[1].tier,3);assert.ok(rows[1].reasons[0].includes('below'));
- assert.equal(rankProfile([{...base,eligibility:{minimumGpa4:3}}],{...p,gpa:''},now)[0].reasons.length,0);
+ assert.equal(rankProfile([{...base,eligibility:{minimumGpa4:3}}],{...p,gpa:''},now)[0].tier,4);
 });
 test('only registered departments are accessible, and parser drops off-domain profile and personal contact',()=>{
  assert.equal(forInstitution('CN','4111010003')[0].id,'tsinghua-ac');
@@ -39,4 +39,22 @@ test('faculty snapshots match institution IDs and retain only official contact d
  const sample='<p>Faculty working in this area:</p><table><tr><td><a href="/info/1.htm">Zhang</a></td><td>Mei</td><td>Professor</td><td>personal@gmail.com</td></tr></table>';
  const [p]=parseFaculty(pku,sample);
  assert.equal(p.email,null);assert.equal(p.name,'Mei Zhang');assert.equal(p.profile,'https://cs.pku.edu.cn/info/1.htm');
+});
+
+test('reviewed CSU, UMSL and Minnesota prerequisites prevent premature priority',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const data=JSON.parse(readFileSync('data/directory.json','utf8'));
+ const profile={...p,destination:'United States'};
+ const at=Date.parse('2026-12-15T18:00:00Z');
+ const get=(profile,id)=>rankProfile(data,profile,at).find(x=>x.r.id===id);
+ const csu=get(profile,'csu-fort-collins-cs-ms');
+ assert.equal(csu.tier,4);
+ assert.match(csu.reasons[0],/before paying/);
+ assert.notEqual(get({...profile,gpa:'3.25'},csu.r.id).tier,4);
+ const umsl=get(profile,'umsl-computer-science-ms');
+ assert.equal(umsl.tier,4);
+ assert.match(umsl.reasons[0],/exception band/);
+ assert.match(get({...profile,gpa:'1.00'},umsl.r.id).reasons[0],/Below the published exception band/);
+ assert.match(umsl.fundingTiming,/No Fall 2027 appointment/);
+ assert.equal(get({...profile,degree:'PhD'},'umn-data').tier,4);
 });

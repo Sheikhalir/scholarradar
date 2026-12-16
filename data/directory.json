@@ -77,7 +77,11 @@
       "Data Systems"
     ],
     "decisionTimeline": null,
-    "unitid": "174066"
+    "unitid": "174066",
+    "eligibility": {
+      "bachelorAlternatives": true
+    },
+    "firstTermFunding": "The lab advertises one funded Fall 2027 place; award and exact coverage are not guaranteed."
   },
   {
     "id": "siue-geo",
@@ -795,7 +799,10 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "China",
-    "social": []
+    "social": [],
+    "eligibility": {
+      "minimumGpa4": 3
+    }
   },
   {
     "id": "sufe-csc-ms",
@@ -886,7 +893,11 @@
     "evidence": [],
     "verified": "2026-12-15",
     "country": "China",
-    "social": []
+    "social": [],
+    "eligibility": {
+      "minimumGpa4": 3,
+      "priorDegree": "Master’s"
+    }
   },
   {
     "id": "sufe-csc-phd",
@@ -1108,7 +1119,10 @@
     "programs": [
       "Computer Science"
     ],
-    "decisionTimeline": null
+    "decisionTimeline": null,
+    "eligibility": {
+      "eligibleLeadCitizenship": "Pakistan"
+    }
   },
   {
     "id": "tsinghua-advanced-ms",
@@ -1627,7 +1641,10 @@
     ],
     "decisionTimeline": null,
     "unitid": "153658",
-    "admissionVerified": true
+    "admissionVerified": true,
+    "eligibility": {
+      "minimumGpa4": 3
+    }
   },
   {
     "opening": null,
@@ -1747,7 +1764,11 @@
     ],
     "decisionTimeline": null,
     "unitid": "126818",
-    "admissionVerified": true
+    "admissionVerified": true,
+    "eligibility": {
+      "standardGpa4": 3,
+      "gpaException": "older-degree-cs-work"
+    }
   },
   {
     "opening": null,
@@ -1787,7 +1808,12 @@
     ],
     "decisionTimeline": null,
     "unitid": "126818",
-    "admissionVerified": true
+    "admissionVerified": true,
+    "eligibility": {
+      "standardGpa4": 3,
+      "gpaException": "older-degree-cs-work"
+    },
+    "firstTermFunding": "Few incoming MS students receive assistantships; confirm before paying if funding is essential."
   },
   {
     "opening": "November 15, 2026",
@@ -1871,5 +1897,51 @@
     "decisionTimeline": null,
     "unitid": "153603",
     "admissionVerified": true
+  },
+  {
+    "id": "umsl-computer-science-ms",
+    "section": "Graduate Funding",
+    "category": "Master’s",
+    "title": "Computer Science MS",
+    "provider": "University of Missouri–St. Louis",
+    "university": "University of Missouri–St. Louis",
+    "country": "United States",
+    "region": "Missouri",
+    "unitid": "178420",
+    "disciplines": [
+      "Computing & Technology"
+    ],
+    "programs": [
+      "Computer Science"
+    ],
+    "funding": "Competitive assistantships",
+    "coverage": "New applicants can seek research or teaching assistantships separately. Research funding and tuition remission depend on a faculty opening and funding source.",
+    "firstTermFunding": "Incoming applicants may apply for a GRA after applying for admission. No Fall 2027 appointment or full tuition coverage is confirmed.",
+    "deadline": "Fall 2027 assistantship dates expected in January 2027; admission date not verified here",
+    "source": "https://www.umsl.edu/cmpsci/degrees-and-programs/graduate-studies/ms-compsci.html",
+    "apply": "https://www.umsl.edu/cmpsci/degrees-and-programs/graduate-studies/ms-compsci.html",
+    "details": "https://www.umsl.edu/cmpsci/degrees-and-programs/graduate-studies/assistantships.html",
+    "evidence": [
+      "https://www.umsl.edu/cmpsci/degrees-and-programs/graduate-studies/ms-compsci.html",
+      "https://www.umsl.edu/cmpsci/degrees-and-programs/graduate-studies/assistantships.html"
+    ],
+    "verified": "2026-12-16",
+    "academic": "Normally 3.0/4.0. GPA 2.75–2.99 is considered with additional evidence; below 2.75 requires lengthy relevant experience.",
+    "technical": "Evidence of prior computing preparation is reviewed; missing foundations can condition admission.",
+    "documents": null,
+    "remaining": "Confirm tuition, special fees, insurance and stipend with the department before paying.",
+    "start": "Fall 2027",
+    "opening": null,
+    "opensAt": null,
+    "closingDate": null,
+    "closesAt": null,
+    "window": "Not announced",
+    "social": [],
+    "decisionTimeline": null,
+    "eligibility": {
+      "standardGpa4": 3,
+      "gpaException": "documented-range",
+      "reviewFloor": 2.75
+    }
   }
 ]
