@@ -664,5 +664,964 @@
         "profile": null
       }
     ]
+  },
+  "pku-ai": {
+    "verifiedOn": "2026-12-16",
+    "people": [
+      {
+        "name": "Wen Gao",
+        "title": "Boya Chair Professor, CAE Fellow",
+        "email": "wgao@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1158/1827.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhong Chen",
+        "title": "Professor",
+        "email": "zhongchen@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1210/1963.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Lingyu Duan",
+        "title": "Professor",
+        "email": "lingyu@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1211/1972.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Jun Gao",
+        "title": "Professor",
+        "email": "gaojun@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1214/1977.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Dan Hao",
+        "title": "Boya Distinguished Professor",
+        "email": "haodan@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1215/1982.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Gang Huang",
+        "title": "Boya Distinguished Professor",
+        "email": "hg@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1215/1983.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Tiejun Huang",
+        "title": "Boya Distinguished Professor",
+        "email": "tjhuang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1215/1980.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Wenpin Jiao",
+        "title": "Professor",
+        "email": "jwp@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1217/1990.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhi Jin",
+        "title": "Boya Distinguished Professor",
+        "email": "zhijin@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1217/1989.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Wenxin Li",
+        "title": "Professor",
+        "email": "lwx@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/2001.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yingwei Luo",
+        "title": "Professor",
+        "email": "lyw@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/2000.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Siwei Ma",
+        "title": "Professor",
+        "email": "swma@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1220/2011.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhangfang Sui",
+        "title": "Professor",
+        "email": "szf@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Xu Sun",
+        "title": "Tenured Associate Professor",
+        "email": "xusun@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1226/2016.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yonghong Tian",
+        "title": "Boya Distinguished Professor",
+        "email": "yhtian@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1227/2017.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Guoping Wang",
+        "title": "Boya Distinguished Professor",
+        "email": "wgp@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2021.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Houfeng Wang",
+        "title": "Professor",
+        "email": "wanghf@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2025.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Tengjiao Wang",
+        "title": "Professor",
+        "email": "tjwang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2026.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Xiaolin Wang",
+        "title": "Professor",
+        "email": "wxl@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2031.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yasha Wang",
+        "title": "Professor",
+        "email": "wangyasha@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yizhou Wang",
+        "title": "Boya Distinguished Professor",
+        "email": "Yizhou.Wang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2020.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhen Xiao",
+        "title": "Tenured Associate Professor",
+        "email": "xiaozhen@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1231/2040.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Xiaodong Xie",
+        "title": "Research Professor",
+        "email": "donxie@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ruiqin Xiong",
+        "title": "Tenured Associate Professor",
+        "email": null,
+        "profile": "https://cs.pku.edu.cn/info/1231/2032.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yingfei Xiong",
+        "title": "Tenured Associate Professor",
+        "email": "xiongyf@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1231/2034.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Daqing Zhang",
+        "title": "Chair Professor",
+        "email": "dqzhang@sei.pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2054.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ming Zhang",
+        "title": "Professor",
+        "email": "mzhang@net.pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2058.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Minghui Zhou",
+        "title": "Boya Distinguished Professor",
+        "email": "zhmh@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2053.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Kaigui Bian",
+        "title": "Associate Professor",
+        "email": "bkg@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1209/1959.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Baobao Chang",
+        "title": "Associate Professor",
+        "email": "chbb@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1210/1966.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Wei Chen",
+        "title": "Associate Researcher",
+        "email": "pekingchenwei@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1210/1971.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yisong Chen",
+        "title": "Associate Professor",
+        "email": "chenyisong@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1210/1961.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Junfeng Hu",
+        "title": "Associate Professor",
+        "email": "hujf@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1215/1986.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Huizhu Jia",
+        "title": "Research Associate Professor",
+        "email": "hzjia@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1217/1988.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Tingting Jiang",
+        "title": "Associate Professor",
+        "email": "ttjiang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1217/1987.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ge Li",
+        "title": "Associate Professor",
+        "email": "lige@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/1996.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Sheng Li",
+        "title": "Associate Professor",
+        "email": "lisheng@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/1994.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Sujian Li",
+        "title": "Associate Professor",
+        "email": "lisujian@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/1998.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Xuanzhe Liu",
+        "title": "Boya Distinguished Professor",
+        "email": "liuxuanzhe@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yang Liu",
+        "title": "Associate Professor",
+        "email": "liuyang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/1999.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zongqing Lu",
+        "title": "Tenure Track Assistant Professor",
+        "email": "zongqing.lu@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Boxin Shi",
+        "title": "Tenure Track Assistant Professor",
+        "email": "shiboxin@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Bin Sun",
+        "title": "Associate Professor",
+        "email": "bswen@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1226/2015.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yanchun Sun",
+        "title": "Associate Professor",
+        "email": "sunyc@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1226/2013.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Leye Wang",
+        "title": "Tenure Track Assistant Professor",
+        "email": "leyewang@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yunfang Wu",
+        "title": "Associate Professor",
+        "email": "wuyf@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2024.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Hongfei Yan",
+        "title": "Associate Professor",
+        "email": "yanhf@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1232/2042.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Tong Yang",
+        "title": "Associate Professor",
+        "email": null,
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhi Yang",
+        "title": "Associate Researcher",
+        "email": "yangzhi@net.pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1232/2044.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Wei Zeng",
+        "title": "Associate Researcher",
+        "email": "weizeng@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Shiliang Zhang",
+        "title": "Tenure Track Assistant Professor",
+        "email": "slzhang.jdl@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2049.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Haiyan Zhao",
+        "title": "Associate Professor",
+        "email": "zhhy.sei@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2051.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Junfeng Zhao",
+        "title": "Research Professor",
+        "email": "zhaojf@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yanzhen Zou",
+        "title": "Associate Professor",
+        "email": "zouyz@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2055.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Shanshe Wang",
+        "title": "Assistant Researcher",
+        "email": "sswang@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Huarui Zhang",
+        "title": "Assistant Professor",
+        "email": "hrzhang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2057.htm",
+        "phone": null,
+        "research": null
+      }
+    ]
+  },
+  "pku-se": {
+    "verifiedOn": "2026-12-16",
+    "people": [
+      {
+        "name": "Fuqing Yang",
+        "title": "Emeritus Professor, CAS Fellow",
+        "email": "yang@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1158/1826.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Hong Mei",
+        "title": "Professor, CAS Fellow",
+        "email": "meih@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1158/1828.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Bing Xie",
+        "title": "Boya Distinguished Professor",
+        "email": "xieb@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1231/2036.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhong Chen",
+        "title": "Professor",
+        "email": "zhongchen@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1210/1963.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Dan Hao",
+        "title": "Boya Distinguished Professor",
+        "email": "haodan@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1215/1982.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhenjiang Hu",
+        "title": "Chair Professor, Dean",
+        "email": "huzj@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1215/1984.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Wenpin Jiao",
+        "title": "Professor",
+        "email": "jwp@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1217/1990.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhi Jin",
+        "title": "Boya Distinguished Professor",
+        "email": "zhijin@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1217/1989.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Hanpin Wang",
+        "title": "Professor",
+        "email": "whpxhy@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1230/2023.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yasha Wang",
+        "title": "Professor",
+        "email": "wangyasha@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Tao Xie",
+        "title": "Chair Professor",
+        "email": "taoxie@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1231/2039.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yingfei Xiong",
+        "title": "Tenured Associate Professor",
+        "email": "xiongyf@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1231/2034.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Daqing Zhang",
+        "title": "Chair Professor",
+        "email": "dqzhang@sei.pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2054.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Lu Zhang",
+        "title": "Boya Distinguished Professor",
+        "email": "zhanglu.sei@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2056.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Minghui Zhou",
+        "title": "Boya Distinguished Professor",
+        "email": "zhmh@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2053.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Hongjie Chen",
+        "title": "Associate Professor",
+        "email": "chen.hj@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1210/1965.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ge Li",
+        "title": "Associate Professor",
+        "email": "lige@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1219/1996.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zhiyi Ma",
+        "title": "Associate Professor",
+        "email": "mazhiyi@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Leye Wang",
+        "title": "Tenure Track Assistant Professor",
+        "email": "leyewang@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Wei Zhang",
+        "title": "Associate Professor",
+        "email": "zhangw.sei@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2052.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Haiyan Zhao",
+        "title": "Associate Professor",
+        "email": "zhhy.sei@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2051.htm",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Junfeng Zhao",
+        "title": "Research Professor",
+        "email": "zhaojf@pku.edu.cn",
+        "profile": null,
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yanzhen Zou",
+        "title": "Associate Professor",
+        "email": "zouyz@pku.edu.cn",
+        "profile": "https://cs.pku.edu.cn/info/1233/2055.htm",
+        "phone": null,
+        "research": null
+      }
+    ]
+  },
+  "stanford-cs": {
+    "verifiedOn": "2026-12-16",
+    "people": [
+      {
+        "name": "Sara Achour",
+        "title": "Assistant Professor of Computer Science and of Electrical Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/sara-achour",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ehsan Adeli",
+        "title": "Assistant Professor of Psychiatry & Behavioral Sciences, by courtesy, of Biomedical Data Science, and of Computer Science | Director, Stanford Translational AI (STAI) Lab Stanford University",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/ehsan-adeli",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Maneesh Agrawala",
+        "title": "Forest Baskett Professor and Professor, by courtesy, of Electrical Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/maneesh-agrawala",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Alex Aiken",
+        "title": "Alcatel-Lucent Professor of Communications and Networking, Professor of Particle Physics and Astrophysics, and of Photon Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/alex-aiken",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Nima Anari",
+        "title": "Associate Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/nima-anari",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zain Asgar",
+        "title": "Adjunct Professor",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/zain-asgar",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Nirav Atre",
+        "title": "Assistant Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/nirav-atre",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Stephen B. Montgomery",
+        "title": "Professor of Pathology, of Genetics and of Biomedical Data Science, by courtesy, of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/stephen-b-montgomery",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Peter Bailis",
+        "title": "Adjunct Professor",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/peter-bailis-0",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Clark Barrett",
+        "title": "Corbel Professor",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/clark-barrett",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Gill Bejerano",
+        "title": "Professor of Developmental Biology, of Computer Science and of Pediatrics (Genetics)",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/gill-bejerano",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Michael Bernstein",
+        "title": "Professor of Computer Science and Senior Fellow at the Stanford Institute for Human-Centered AI",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/michael-bernstein",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Thomas Binford",
+        "title": "Professor (research) of Computer Science, Emeritus",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/thomas-binford",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Jeannette Bohg",
+        "title": "Associate Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/jeannette-bohg",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Dan Boneh",
+        "title": "Cryptography Professor and Professor of Electrical Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/dan-boneh",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Adam Bouland",
+        "title": "Assistant Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/adam-bouland",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Emma Brunskill",
+        "title": "Associate Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/emma-brunskill",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Mike Carbin",
+        "title": "Visiting Associate Professor",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/mike-carbin",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Edward Chang",
+        "title": "Adjunct Professor, Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/edward-chang-0",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Moses Charikar",
+        "title": "Donald E. Knuth Professor and Professor, by courtesy, of Mathematics",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/moses-charikar",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Yejin Choi",
+        "title": "Dieter Schwarz Foundation Professor of Computer Science, Senior Fellow at the Stanford Institute for Human-Centered AI",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/yejin-choi-0",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "William Dally",
+        "title": "Adjunct Professor, Emeritus",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/william-dally-0",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Emma Dauterman",
+        "title": "Assistant Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/emma-dauterman",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Dora Demszky",
+        "title": "Assistant Professor, Graduate School of Education, Assistant Professor, by courtesy, Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/dora-demszky",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ron Dror",
+        "title": "Cheriton Family Professor and Professor, by courtesy, of Structural Biology and of Molecular & Cellular Physiology",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/ron-dror",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Zakir Durumeric",
+        "title": "Assistant Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/zakir-durumeric",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Dawson Engler",
+        "title": "Associate Professor of Computer Science and of Electrical Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/dawson-engler",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Stefano Ermon",
+        "title": "Associate Professor of Computer Science and Senior Fellow, by courtesy, at the Woods Institute for the Environment",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/stefano-ermon",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Kayvon Fatahalian",
+        "title": "Associate Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/kayvon-fatahalian",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Ron Fedkiw",
+        "title": "Canon Professor in the School of Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/ron-fedkiw",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Edward Feigenbaum",
+        "title": "Professor of Computer Science, Emeritus",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/edward-feigenbaum",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Chelsea Finn",
+        "title": "Assistant Professor of Computer Science and of Electrical Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/chelsea-finn",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Emily Fox",
+        "title": "Professor of Statistics and of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/emily-fox",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Adrien Gaidon",
+        "title": "Adjunct Professor",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/adrien-gaidon",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Michael Genesereth",
+        "title": "Associate Professor of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/michael-genesereth",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Noah Goodman",
+        "title": "Professor of Psychology and of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/noah-goodman",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Christopher Gregg",
+        "title": "Associate Professor (Teaching) of Computer Science",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/christopher-gregg",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Carlos Ernesto Guestrin",
+        "title": "Fortinet Founders Professor and Senior Fellow at the Stanford Institute for Human-Centered AI",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/carlos-guestrin",
+        "phone": null,
+        "research": null
+      },
+      {
+        "name": "Leonidas Guibas",
+        "title": "Paul Pigott Professor of Engineering and Professor, by courtesy, of Electrical Engineering",
+        "email": null,
+        "profile": "https://www.cs.stanford.edu/people/leonidas-guibas",
+        "phone": null,
+        "research": null
+      }
+    ]
   }
 }

@@ -19,3 +19,24 @@ test('only registered departments are accessible, and parser drops off-domain pr
  const [uf]=parseFaculty(departments[0],'<div class="cn-list-row cn-list-item vcard individual item"><span class="given-name">A</span><span class="family-name">Smith</span><span class="title notranslate">Assistant Professor</span><span class="tel cn-phone-number-type-homephone"><span class="value">555-123-4567</span></span>');
  assert.equal(uf.phone,null);
 });
+
+test('faculty snapshots match institution IDs and retain only official contact domains', async()=>{
+ const {readFileSync}=await import('node:fs');
+ const rows=JSON.parse(readFileSync('data/faculty-snapshot.json','utf8'));
+ for(const d of departments){
+  const index=readFileSync(d.country==='US'?'public/us-universities.csv':'public/china-universities-en.csv','utf8');
+  assert.ok(index.includes('\n'+d.institution+','));
+  const entries=rows[d.id].people;
+  assert.ok(entries.length >= 10);
+  assert.equal(new Set(entries.map(p=>p.name)).size,entries.length);
+  const campus=new URL(d.source).hostname.split('.').slice(d.country==='US'?-2:-3).join('.');
+  for(const p of entries){
+   if(p.profile){const u=new URL(p.profile);assert.equal(u.protocol,'https:');assert.ok(u.hostname===campus||u.hostname.endsWith('.'+campus));}
+   if(p.email){const host=p.email.toLowerCase().split('@')[1];assert.ok(host===campus||host.endsWith('.'+campus));}
+  }
+ }
+ const pku=departments.find(x=>x.id==='pku-ai');
+ const sample='<p>Faculty working in this area:</p><table><tr><td><a href="/info/1.htm">Zhang</a></td><td>Mei</td><td>Professor</td><td>personal@gmail.com</td></tr></table>';
+ const [p]=parseFaculty(pku,sample);
+ assert.equal(p.email,null);assert.equal(p.name,'Mei Zhang');assert.equal(p.profile,'https://cs.pku.edu.cn/info/1.htm');
+});

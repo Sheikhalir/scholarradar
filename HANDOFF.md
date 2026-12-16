@@ -50,3 +50,5 @@ Associate a program with the exact campus UNITID and set admissionVerified only 
 Profile Match lives in `app/profile-match.tsx` and `lib/profile-match.mjs`. For source-backed GPA thresholds add structured rules, not loose numeric extraction. Faculty lookup uses `app/api/faculty/route.ts`, `lib/faculty-sources.mjs`, and `app/faculty-directory.tsx`. The app does not message professors. Run `node --test tests/*.test.mjs` and smoke-test both mapped IDs after deploying.
 
 If publisher egress or an upstream layout prevents live retrieval, the API serves the labeled `data/faculty-snapshot.json` snapshot verified 2026-12-16 from those same department sources. It is not represented as a live response. Refresh by parsing current official directories, inspecting counts and field boundaries, and updating the verification date.
+
+Faculty coverage also includes Peking Computer Science's AI and Software Engineering research groups and Stanford Computer Science. The Peking groups can overlap. Stanford's directory does not list contact fields: leave them blank and link to the official profiles.
