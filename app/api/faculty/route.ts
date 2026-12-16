@@ -1,4 +1,5 @@
 import {departments,parseFaculty} from "../../../lib/faculty-sources.mjs";
+import snapshots from "../../../data/faculty-snapshot.json";
 export const dynamic="force-dynamic";
 const max=700000;
 export async function GET(req:Request){
@@ -18,6 +19,8 @@ export async function GET(req:Request){
   html+=decoder.decode();
   const people=parseFaculty(d,html);
   if(!people.length)throw Error();
-  return Response.json({source:d.source,people},{headers:{"Cache-Control":"public, max-age=1800"}});
- }catch{return Response.json({source:d.source,error:"The official directory could not be read right now."},{status:502,headers:{"Cache-Control":"no-store"}})}
+  return Response.json({source:d.source,people,mode:"live"},{headers:{"Cache-Control":"public, max-age=1800"}});
+ }catch{const saved=snapshots[d.id as keyof typeof snapshots];
+ if(saved?.people.length)return Response.json({source:d.source,...saved,mode:"snapshot"},{headers:{"Cache-Control":"public, max-age=300"}});
+ return Response.json({source:d.source,error:"The official directory could not be read right now."},{status:502,headers:{"Cache-Control":"no-store"}})}
 }

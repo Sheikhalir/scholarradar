@@ -1,0 +1,668 @@
+{
+  "uf-cise": {
+    "verifiedOn": "2026-12-16",
+    "people": [
+      {
+        "name": "Mohammad Al-Saad",
+        "title": "Instructional Assistant Professor",
+        "email": null,
+        "phone": null,
+        "research": "Brain-Computer Interfaces, Human-AI Interaction, Human-Computer Interaction Research Interests Human-Drone Interaction, Attention Enhancement for ADHD, Neurotechnology, Neural Interfaces Awards & Distinctions Tampa Bay Top 10 Under 40",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/mohammad-al-saad/"
+      },
+      {
+        "name": "Lisa Anthony",
+        "title": "Associate Professor",
+        "email": "lanthony@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/lisa-anthony/"
+      },
+      {
+        "name": "Vincent Bindschaedler",
+        "title": "Associate Professor",
+        "email": "vbindschaedler@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/vincent-bindschaedler/"
+      },
+      {
+        "name": "Christina Boucher",
+        "title": "Professor",
+        "email": "christinaboucher@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/christina-boucher/"
+      },
+      {
+        "name": "Kevin Butler",
+        "title": "Professor &#038; Chair",
+        "email": "butler@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/kevin-butler/"
+      },
+      {
+        "name": "Sharon Chu",
+        "title": "Associate Professor",
+        "email": "slchu@ufl.edu",
+        "phone": null,
+        "research": "Machine Learning Education Ph.D., Computer Engineering, University of Florida, 2017 M.S., Computer Engineering, University of Florida, 1999 B.A., Classical Studies, University of Florida, 1997 Research Interests Machine Learning, Natural Language Processing, Object-Oriented Programming",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/sharon-chu/"
+      },
+      {
+        "name": "Alin Dobra",
+        "title": "Master Lecturer",
+        "email": "adobra@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/alin-dobra/"
+      },
+      {
+        "name": "Bonnie Dorr",
+        "title": "Professor",
+        "email": "bonniejdorr@ufl.edu",
+        "phone": null,
+        "research": "Computer Vision & Medical Image Computing, Graphics and Visualization, Machine Learning Awards & Distinctions",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/bonnie-dorr/"
+      },
+      {
+        "name": "Joshua Fox",
+        "title": "Senior Lecturer",
+        "email": "joshuafox@ufl.edu",
+        "phone": null,
+        "research": "CS Education Research, Educational Technologies, Human-Centered Computing, AI Education",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/joshua-fox/"
+      },
+      {
+        "name": "Alexandre Gomes de Siqueira",
+        "title": "Assistant Instructional Professor",
+        "email": "agomesdesiqueira@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/alexandre-siqueira/"
+      },
+      {
+        "name": "Christan Grant",
+        "title": "Associate Professor",
+        "email": "christan@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/christan-grant/"
+      },
+      {
+        "name": "Eakta Jain",
+        "title": "Associate Professor",
+        "email": "ejain@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/eakta-jain/"
+      },
+      {
+        "name": "Zhe Jiang",
+        "title": "Associate Professor",
+        "email": "zhe.jiang@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/zhe-jiang/"
+      },
+      {
+        "name": "Yuanyuan Lei",
+        "title": "Assistant Professor",
+        "email": "yuanyuan.lei@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/yuanyuan-lei/"
+      },
+      {
+        "name": "Kyla McMullen",
+        "title": "Associate Professor",
+        "email": "drkyla@ufl.edu",
+        "phone": null,
+        "research": "Human-Centered Computing Education Ph.D., Computer Science and Engineering, University of Michigan &#8211; 2012 M.S., Computer Science and Engineering, University of Michigan &#8211; 2007 B.S., Computer Science, University of Maryland, Baltimore County &#8211; 2005 Research Interests Utilizing signal processing to render 3D audio, Using 3D audio to sonify in",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/kyla-mcmullen/"
+      },
+      {
+        "name": "Jorg Peters",
+        "title": "Professor",
+        "email": "jorg@cise.ufl.edu",
+        "phone": null,
+        "research": "Scientific Computing, Data Science Visualization, Geometric Modeling,, VR, Graphics Education Ph.D U Wisconsin, 1990 Research Interests Modeling and computing with geometry: computer graphics, geometric design, numerical computations, surgery simulation Publications Recent publications can be found at http://www.cise.ufl.edu/research/SurfLab/pubs.shtml Award",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/jorg-peters/"
+      },
+      {
+        "name": "Sara Rampazzi",
+        "title": "Assistant Professor",
+        "email": "srampazzi@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/sara-rampazzi/"
+      },
+      {
+        "name": "Neha Rani",
+        "title": "Assistant Instructional Professor",
+        "email": "neharani@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/neha-rani/"
+      },
+      {
+        "name": "Cheryl Resch",
+        "title": "Assistant Instructional Professor",
+        "email": "cheryl.resch@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/cheryl-resch/"
+      },
+      {
+        "name": "Sartaj Sahni",
+        "title": "Distinguished Professor",
+        "email": "sahni@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/sartaj-sanhi/"
+      },
+      {
+        "name": "Meera Sitharam",
+        "title": "Professor",
+        "email": "sitharam@cise.ufl.edu",
+        "phone": null,
+        "research": "Geometry, Complexity, Discrete modeling and algorithms, Open source mathematical software, Application of the above in Natural and Social Sciences and Engineering Awards & Distinctions",
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/meera-sitharam/"
+      },
+      {
+        "name": "My Thai",
+        "title": "Professor",
+        "email": "mythai@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/my-thai/"
+      },
+      {
+        "name": "Dung Tran",
+        "title": "Assistant Professor",
+        "email": "dungtran@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/dung-tran/"
+      },
+      {
+        "name": "Alper Üngör",
+        "title": "Associate Professor",
+        "email": "ungor@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/alper-ungor/"
+      },
+      {
+        "name": "Daisy Wang",
+        "title": "Professor",
+        "email": "daisyw@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/daisy-wang/"
+      },
+      {
+        "name": "Rong Zhang",
+        "title": "Senior Lecturer",
+        "email": "rzhang@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/rong-zhang/"
+      },
+      {
+        "name": "Abdelsalam (Sumi) Helal",
+        "title": "Emeritus Professor",
+        "email": "helal@cise.ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/abdelsalam-sumi-helal/"
+      },
+      {
+        "name": "Joseph Wilson",
+        "title": "Emeritus Associate Professor",
+        "email": "jnw@ufl.edu",
+        "phone": null,
+        "research": null,
+        "profile": "https://cise.ufl.edu/people/faculty/faculty-profiles/name/joseph-wilson/"
+      }
+    ]
+  },
+  "tsinghua-ac": {
+    "verifiedOn": "2026-12-16",
+    "people": [
+      {
+        "name": "Qingyao Ai",
+        "title": "Assistant Professor",
+        "email": "aiqy@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Information Retrieval, Machine Learning, Natural Language Processing",
+        "profile": null
+      },
+      {
+        "name": "Carlo V. Cannistraci",
+        "title": "Professor",
+        "email": "kailong@mail.tsinghua.edu.cn",
+        "phone": null,
+        "research": "Information theory, Machine intelligence, Network science, Socio-economic systems, Complex big data in neuro and life sciences.",
+        "profile": "https://brain.tsinghua.edu.cn/en/info/1010/1003.htm"
+      },
+      {
+        "name": "Jianfei Chen",
+        "title": "Associate Professor",
+        "email": "jianfeic@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Deep Learning",
+        "profile": "https://ml.cs.tsinghua.edu.cn/~jianfei/"
+      },
+      {
+        "name": "Jianxin Chen",
+        "title": "Associate Professor",
+        "email": "chenjianxin@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Quantum Computer System and Software, Quantum Design Automation, AI for Quantum",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1313/4582.htm"
+      },
+      {
+        "name": "Jing Chen",
+        "title": "Professor",
+        "email": "jchencs@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Theory of Computing, Algorithmic Game Theory, Blockchains",
+        "profile": "https://hpc.cs.tsinghua.edu.cn/en/info/1537/2714.htm"
+      },
+      {
+        "name": "Ting Chen",
+        "title": "Professor",
+        "email": "tingchen@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Machine Learning, Computational Biology, Medical Informatics and Precision Medicine, Algorithm Design",
+        "profile": null
+      },
+      {
+        "name": "Wenguang Chen",
+        "title": "Professor",
+        "email": "cwg@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Parallel Computing, Compiler, Mobile Computing",
+        "profile": null
+      },
+      {
+        "name": "Yu Chen",
+        "title": "Associate Professor",
+        "email": "yuchen@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Operating Systems for Data Center, Compiling for Deep Learning, System Optimization for AI",
+        "profile": null
+      },
+      {
+        "name": "Yong Cui",
+        "title": "Professor",
+        "email": "cuiyong@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Network Architecture, Next Generation Internet",
+        "profile": null
+      },
+      {
+        "name": "Zhidong Deng",
+        "title": "Professor",
+        "email": "michael@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Artificial intelligence, Self-driving Car, Computational Intelligence & Robotics",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4386.htm"
+      },
+      {
+        "name": "Yuxiao Dong",
+        "title": "Assistant Professor",
+        "email": "yuxiaod@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Data Mining, Graph Machine Learning, Pre-Training Models, Social Networks",
+        "profile": "https://keg.cs.tsinghua.edu.cn/yuxiao/"
+      },
+      {
+        "name": "Ling Feng",
+        "title": "Professor",
+        "email": "fengling@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Context-Aware Data Management towards Ambient Intelligence, Data Mining and Warehousing, Distributed Object-Oriented Database Management Systems",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1303/4316.htm"
+      },
+      {
+        "name": "Yuan Feng",
+        "title": "Professor",
+        "email": "yuan_feng@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Quantum program theory, quantum program verification, quantum communicating systems",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4483.htm"
+      },
+      {
+        "name": "Xiaolin Hu",
+        "title": "Associate Professor",
+        "email": "xlhu@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Computer Vision, computational neuroscience, deep learning",
+        "profile": null
+      },
+      {
+        "name": "Minlie Huang",
+        "title": "Professor",
+        "email": "aihuang@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Machine learning applications, deep learning, natural language processing",
+        "profile": null
+      },
+      {
+        "name": "Zhengfeng Ji",
+        "title": "Professor",
+        "email": "jizhengfeng@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Quantum computing, Theory of computation",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4388.htm"
+      },
+      {
+        "name": "Chao Li",
+        "title": "Associate Professor",
+        "email": "li-chao@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Data and Knowledge Engineer, Big Data, Advanced Intelligent Databases, Data Foundations for AI; and their Applications in Health, Transportation, Industry Chain, Smart City, Planning, etc.",
+        "profile": "https://www.bnrist.tsinghua.edu.cn/bnristen/info/1258/3205.htm"
+      },
+      {
+        "name": "Dan Li",
+        "title": "Professor",
+        "email": "tolidan@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Internet Architecture, P2P Networks, Cloud Computing Networks, Green Networking, Internet of Things",
+        "profile": "https://nasp.cs.tsinghua.edu.cn/lidan.html"
+      },
+      {
+        "name": "Guoliang Li",
+        "title": "Professor",
+        "email": "liguoliang@tsinghua.edu.cn",
+        "phone": null,
+        "research": "AI+DB, use AI techniques to optimize database and use DB techniques to make AI scalable; hybrid crowd machine computing; big data cleaning, integration and visualization",
+        "profile": "https://dbgroup.cs.tsinghua.edu.cn/ligl/"
+      },
+      {
+        "name": "Zhaolin Li",
+        "title": "Professor",
+        "email": "lzl73@mail.tsinghua.edu.cn",
+        "phone": null,
+        "research": "Computer System Architecture, Crowd Core Processors, Intelligent Processors, Parallel Programming and Compilation Optimization",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1300/4367.htm"
+      },
+      {
+        "name": "Huaping Liu",
+        "title": "Professor",
+        "email": "hpliu@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Robot Intelligent Control, Visual Object Tracking",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4389.htm"
+      },
+      {
+        "name": "Yang Liu",
+        "title": "Professor",
+        "email": "liuyang2011@tsinghua.edu.cn",
+        "phone": null,
+        "research": "natural language processing, Machine Translation",
+        "profile": null
+      },
+      {
+        "name": "Yiqun Liu",
+        "title": "Professor",
+        "email": "yiqunliu@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Web Information Retrieval, User Behavior Analysis, Natural Language Processing",
+        "profile": null
+      },
+      {
+        "name": "Yongjin Liu",
+        "title": "Professor",
+        "email": "liuyongjin@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Computer Graphics, Computer-Aided Design, Multi-Disciplinary Research on Visual Media",
+        "profile": "https://cg.cs.tsinghua.edu.cn/people/~Yongjin/Yongjin.htm"
+      },
+      {
+        "name": "Zhiyuan Liu",
+        "title": "Associate Professor",
+        "email": "liuzy@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Social Computation, Knowledge Graphs, natural language processing",
+        "profile": null
+      },
+      {
+        "name": "Youyou Lu",
+        "title": "Associate Professor",
+        "email": "luyouyou@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Distributed Systems, Storage System, Computer Architecture",
+        "profile": null
+      },
+      {
+        "name": "Weiying Ma",
+        "title": "Professor",
+        "email": "maweiying@air.tsinghua.edu.cn",
+        "phone": null,
+        "research": "Artificial intelligence (machine learning, natural language processing, search and recommender system, big data mining); and health computing which explores the application of artificial intelligence in life sciences, biomedical, pharmaceutics, genetic engineering, and precision medicine.",
+        "profile": "https://air.tsinghua.edu.cn/en/info/1046/1189.htm"
+      },
+      {
+        "name": "Zaiqing Nie",
+        "title": "Professor",
+        "email": "zaiqing@air.tsinghua.edu.cn",
+        "phone": null,
+        "research": "Big Data, Data Mining, NLP and Multimodal Machine Learning",
+        "profile": "https://air.tsinghua.edu.cn/en/info/1046/1192.htm"
+      },
+      {
+        "name": "Dan Pei",
+        "title": "Professor",
+        "email": "peidan@tsinghua.edu.cn",
+        "phone": null,
+        "research": "AIOps for Critical Infrastructure, AIOps for Embodied Systems, and Time Series Intelligence.",
+        "profile": null
+      },
+      {
+        "name": "Xuehai Qian",
+        "title": "Professor",
+        "email": "xuehaiq@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Parallel system and architecture, Machine learning system and architecture, Hardware security",
+        "profile": "https://hpc.cs.tsinghua.edu.cn/en/info/1537/2730.htm"
+      },
+      {
+        "name": "Ju Ren",
+        "title": "Associate Professor",
+        "email": "renju@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Internet of Things, Network Computing, Edge Intelligence, Operating Systems",
+        "profile": null
+      },
+      {
+        "name": "Yuanchun Shi",
+        "title": "Professor",
+        "email": "shiyc@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Human Computer Interaction, Pervasive computing, Network Multimedia",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1306/4332.htm"
+      },
+      {
+        "name": "Fuchun Sun",
+        "title": "Professor",
+        "email": "fcsun@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Active Sensing and Dexterious Operations, Cross Modal Learning",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1312/4393.htm"
+      },
+      {
+        "name": "Lifeng Sun",
+        "title": "Professor",
+        "email": "sunlf@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Network Multimedia",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1306/4333.htm"
+      },
+      {
+        "name": "Jie Tang",
+        "title": "Professor",
+        "email": "jietang@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Social Networking Analysis, Data Mining, Machine Learning",
+        "profile": null
+      },
+      {
+        "name": "Dongsheng Wang",
+        "title": "Professor",
+        "email": "wds@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Computer Architecture, Neural Network Processors, Hardware Security and Big Data Processing",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1300/4441.htm"
+      },
+      {
+        "name": "Hongning Wang",
+        "title": "Associate Professor",
+        "email": "hw-ai@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Machine Learning, Information Retrieval, Large Language Models",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1313/4406.htm"
+      },
+      {
+        "name": "Jianyong Wang",
+        "title": "Professor",
+        "email": "jianyong@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Data Mining, Machine Learning, AI for Healthcare",
+        "profile": "https://dbgroup.cs.tsinghua.edu.cn/wangjy/"
+      },
+      {
+        "name": "Yongwei Wu",
+        "title": "Professor",
+        "email": "wuyw@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Parallel and Distributed Computing",
+        "profile": null
+      },
+      {
+        "name": "Hua Xu",
+        "title": "Associate Professor",
+        "email": "xuhua@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Multi-objective Optimization based on Evolutionary Computation",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1313/4458.htm"
+      },
+      {
+        "name": "Ke Xu",
+        "title": "Professor",
+        "email": "xuke@tsinghua.edu.cn",
+        "phone": null,
+        "research": "New Generation Network Architecture, Network Routing, High Performance Routers, P2P and Overlay Network, Internet of Things(IoT), Network virtualization and optimization",
+        "profile": null
+      },
+      {
+        "name": "Kun Xu",
+        "title": "Associate Professor",
+        "email": "xukun@tsinghua.edu.cn",
+        "phone": null,
+        "research": "real-time rendering, image/video editing, 3D scene synthesis",
+        "profile": null
+      },
+      {
+        "name": "Mingwei Xu",
+        "title": "Professor",
+        "email": "xumw@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Computer Network, Cybersecurity",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1309/4353.htm"
+      },
+      {
+        "name": "Chun Yu",
+        "title": "Associate Professor",
+        "email": "chunyu@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Human-computer interaction, pervasive computing",
+        "profile": null
+      },
+      {
+        "name": "Wenjian Yu",
+        "title": "Professor",
+        "email": "yu-wj@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Machine Learning, Numerical algorithm, EDA algorithm and software",
+        "profile": null
+      },
+      {
+        "name": "Jidong Zhai",
+        "title": "Professor",
+        "email": "zhaijidong@tsinghua.edu.cn",
+        "phone": null,
+        "research": "High performance computing, Parallel and Distributed Computing, Computer System Software",
+        "profile": null
+      },
+      {
+        "name": "Min Zhang",
+        "title": "Professor",
+        "email": "z-m@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Information Retrieval, User Behavior Analysis, Machine Learning",
+        "profile": null
+      },
+      {
+        "name": "Mingxing Zhang",
+        "title": "Assistant Professor",
+        "email": "zhang_mingxing@mail.tsinghua.edu.cn",
+        "phone": null,
+        "research": "distributed systems and new hardware technologies",
+        "profile": null
+      },
+      {
+        "name": "Songhai Zhang",
+        "title": "Associate Professor",
+        "email": "shz@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Computer graphics, media computing, Image/Video analysis and processing",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1307/4342.htm"
+      },
+      {
+        "name": "Yaqin Zhang",
+        "title": "Professor",
+        "email": "zhangyaqin@air.tsinghua.edu.cn",
+        "phone": null,
+        "research": "Artificial Intelligence, Autonomous Driving, Cloud Computig",
+        "profile": "https://air.tsinghua.edu.cn/en/info/1046/1188.htm"
+      },
+      {
+        "name": "Yong Zhang",
+        "title": "Associate Professor",
+        "email": "zhangyong05@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Database: Column Storage, Row-column Mixed Storage, Key-Value Store, DaaS (Database as a Service), History Database; Digital Library/Massive Data Management: Durable Top-k Query, Similarity Calculation, Collaborative Filtering, Micro-blog Recommendation, Tag-basd Resource and Document Recommendation, Hot Stock Block Discovery; GIS: Distributed Geography File",
+        "profile": null
+      },
+      {
+        "name": "Youhui Zhang",
+        "title": "Professor",
+        "email": "zyh02@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Micro-architecture, Cluster computing, and User-level Virtualization technologies",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1300/4375.htm"
+      },
+      {
+        "name": "Ying Zhao",
+        "title": "Associate Professor",
+        "email": "yingz@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Data Mining, Machine Learning, Autonomic Computing",
+        "profile": "https://www.cs.tsinghua.edu.cn/csen/info/1301/4382.htm"
+      },
+      {
+        "name": "Jun Zhu",
+        "title": "Professor",
+        "email": "dcszj@tsinghua.edu.cn",
+        "phone": null,
+        "research": "Machine Learning",
+        "profile": null
+      }
+    ]
+  }
+}
